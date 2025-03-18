@@ -23,6 +23,7 @@ namespace CMSOnline
                 MelonLogger.Msg("Reached 'garage', Enabling UDP");
                 InitializeUDP();
                 LocatePlayerObject();
+                GeneratePlayerGameObject();
                 isInitialized = true;
             }
         }
@@ -31,7 +32,7 @@ namespace CMSOnline
         {
             if (isInitialized)
             {
-                UpdateHostPlayerPosition();
+                UpdatePlayerPosition();
             } 
         }
 
@@ -54,7 +55,6 @@ namespace CMSOnline
         Thread receiveThread; // Receiving Thread
 
         // CMS Online
-        GameObject playerObject;
         Vector3 playerPosition;
 
         public void SendData(string message) // Use to send data to Python
@@ -135,8 +135,13 @@ namespace CMSOnline
             // SessionType:
             string decodedOpCode = input.Substring(0, 4);
 
-            if (decodedOpCode == "0004")   // OP 0004: Set host gameobject position to
+            if (decodedOpCode == "0004")   // OP 0004: Set new host's DecoyPlayerObject on client-side position.
             {
+                if (sessionType == "Server")
+                {
+                    MelonLogger.Msg($"OP: {decodedOpCode} is executable on client-side only!");
+                    return;
+                }
                 MelonLogger.Msg($"Raw Position: {input}");
                 string formattedPosition = input.Substring(5);
                 MelonLogger.Msg($"formattedPosition (Step 1/2): {formattedPosition}");
@@ -148,10 +153,35 @@ namespace CMSOnline
                 float convertedPosY = ConvertStringToFloat(posY);
                 float convertedPosZ = ConvertStringToFloat(posZ);
                 Vector3 newPosition = new Vector3(convertedPosX, convertedPosY, convertedPosZ);
-                if (newPosition != playerObject.transform.position)
+                if (newPosition != DecoyPlayerPosition)
                 {
-                    HostPlayerObject.transform.position = newPosition;
+                    DecoyPlayerObject.transform.position = newPosition;
                 }                
+                return;
+            }
+
+            if (decodedOpCode == "0005")// OP 0005: Set new host's DecoyPlayerObject on server-side position.
+            {
+                if (sessionType == "Client")
+                {
+                    MelonLogger.Msg($"OP: {decodedOpCode} is executable on client-side only!");
+                    return;
+                }
+                MelonLogger.Msg($"Raw Position: {input}");
+                string formattedPosition = input.Substring(5);
+                MelonLogger.Msg($"formattedPosition (Step 1/2): {formattedPosition}");
+                string posX = formattedPosition.Substring(1, formattedPosition.IndexOf(',') - 1);
+                string posY = formattedPosition.Substring(formattedPosition.IndexOf(',') + 2, formattedPosition.IndexOf(',', formattedPosition.IndexOf(',') + 1) - formattedPosition.IndexOf(',') - 2);
+                string posZ = formattedPosition.Substring(formattedPosition.LastIndexOf(',') + 2, formattedPosition.Length - formattedPosition.LastIndexOf(',') - 3);
+                MelonLogger.Msg($"Extracted PosX: {posX} , PosY: {posY} , PosZ: {posZ}");
+                float convertedPosX = ConvertStringToFloat(posX);
+                float convertedPosY = ConvertStringToFloat(posY);
+                float convertedPosZ = ConvertStringToFloat(posZ);
+                Vector3 newPosition = new Vector3(convertedPosX, convertedPosY, convertedPosZ);
+                if (newPosition != DecoyPlayerPosition)
+                {
+                    DecoyPlayerObject.transform.position = newPosition;
+                }
                 return;
             }
 
@@ -185,33 +215,42 @@ namespace CMSOnline
 
         // Additional Logic for CMS Online.
 
-        GameObject HostPlayerObject;
-        GameObject ClientPlayerObject;
+        GameObject DecoyPlayerObject;
 
         public string sessionType = "Not Set";
 
-        Vector3 HostPlayerPosition;
+        Vector3 DecoyPlayerPosition;
 
         void GeneratePlayerGameObject()
         {
-            if (playerObject == null)
+            DecoyPlayerObject = GameObject.CreatePrimitive(PrimitiveType.Capsule);
+            Rigidbody rb = DecoyPlayerObject.AddComponent<Rigidbody>();
+            rb.isKinematic = true;
+            DecoyPlayerObject.transform.position = Camera.main.transform.position;
+            DecoyPlayerObject.transform.rotation = Camera.main.transform.rotation;
+            DecoyPlayerObject.GetComponent<Collider>().enabled = false; // Disable GameObject collision to prevent weird behavior.
+            DecoyPlayerObject.layer = LayerMask.NameToLayer("Default");
+            MeshRenderer renderer = DecoyPlayerObject.GetComponent<MeshRenderer>();
+            if (renderer != null)
             {
-                MelonLogger.Error("No Player Object!");
+                renderer.material.color = Color.red; 
             }
-            HostPlayerObject = GameObject.CreatePrimitive(PrimitiveType.Capsule);
-            HostPlayerObject.transform.position = playerObject.transform.position;
-            HostPlayerObject.transform.rotation = playerObject.transform.rotation;
-            HostPlayerObject.GetComponent<Collider>().enabled = false; // Disable GameObject collision to prevent weird behavior.
-            HostPlayerObject.name = "DecoyHostPlayerObject";
+            DecoyPlayerObject.transform.localScale = new Vector3(1, 1, 1);
+            DecoyPlayerObject.name = "DecoyHostPlayerObject";
         }
 
         void LocatePlayerObject()
         {
             try
             {
-                playerObject = GameObject.Find("First Person Controller");
-                playerPosition = playerObject.transform.position;
-                GeneratePlayerGameObject();
+                try
+                {
+                    playerPosition = Camera.main.transform.position;
+                }
+                catch (Exception e)
+                {
+                    MelonLogger.Error(e);
+                }
             }
             catch (Exception e)
             {
@@ -220,13 +259,13 @@ namespace CMSOnline
             }
         }
 
-        void UpdateHostPlayerPosition()
+        void UpdatePlayerPosition()
         {
-            if (Vector3.Distance(HostPlayerPosition, playerObject.transform.position) > 0.01f)
+            if (Vector3.Distance(playerPosition, Camera.main.transform.position) > 0.01f)
             {
-                HostPlayerPosition = playerObject.transform.position;
-                MelonLogger.Msg($"New Host Position (Vector3): {HostPlayerPosition.ToString()}");
-                SendData($"0002:{HostPlayerPosition.ToString()}");
+                playerPosition = Camera.main.transform.position;
+                MelonLogger.Msg($"New Host Position (Vector3): {playerPosition.ToString()}");
+                SendData($"0002:{playerPosition.ToString()}");
             }
 
             //if (Vector3.Distance(playerPosition, playerObject.transform.position) > 0.01f)

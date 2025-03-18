@@ -21961,3 +21961,186 @@
 2025-03-17 15:11:40,447 - __main__ - INFO - Set Host Position: (2.2, 0.7, 19.9)
 2025-03-17 15:11:40,489 - __main__ - DEBUG - Decoded opcode: 0002
 2025-03-17 15:11:40,489 - __main__ - INFO - Set Host Position: (2.2, 0.7, 19.9)
+2025-03-18 15:49:41,424 - __main__ - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-18 15:49:41,429 - __main__ - DEBUG - Signaling Server session to Unity.
+2025-03-18 15:49:41,429 - __main__ - INFO - Server address: [36m0.0.0.0[0m
+2025-03-18 15:49:41,430 - __main__ - INFO - Server port: [36m9000[0m
+2025-03-18 15:49:41,431 - __main__ - INFO - [36mWhitelist is enabled![0m
+2025-03-18 15:49:41,431 - __main__ - DEBUG - Whitelisted IPs: [36m['192.168.1.6'][0m
+2025-03-18 15:49:41,431 - __main__ - INFO - [94mActing as Server![0m
+2025-03-18 15:49:41,433 - __main__ - INFO - Server listening on [36m0.0.0.0:9000[0m
+2025-03-18 15:49:41,440 - __main__ - DEBUG - Decoded opcode: Suce
+2025-03-18 15:49:43,508 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:43,509 - __main__ - INFO - Set Host Position: (7.9, 0.7, 15.0)
+2025-03-18 15:49:43,550 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:43,550 - __main__ - INFO - Set Host Position: (7.8, 0.7, 15.1)
+2025-03-18 15:49:43,593 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:43,593 - __main__ - INFO - Set Host Position: (7.8, 0.7, 15.2)
+2025-03-18 15:49:43,645 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:43,645 - __main__ - INFO - Set Host Position: (7.8, 0.7, 15.4)
+2025-03-18 15:49:43,729 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:43,729 - __main__ - INFO - Set Host Position: (7.8, 0.7, 15.6)
+2025-03-18 15:49:43,740 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:43,741 - __main__ - INFO - Set Host Position: (7.7, 0.7, 15.8)
+2025-03-18 15:49:43,825 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:43,826 - __main__ - INFO - Set Host Position: (7.7, 0.7, 16.1)
+2025-03-18 15:49:43,837 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:43,837 - __main__ - INFO - Set Host Position: (7.7, 0.7, 16.3)
+2025-03-18 15:49:43,910 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:43,910 - __main__ - INFO - Set Host Position: (7.6, 0.7, 16.5)
+2025-03-18 15:49:43,933 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:43,933 - __main__ - INFO - Set Host Position: (7.6, 0.7, 16.8)
+2025-03-18 15:49:44,019 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:44,019 - __main__ - INFO - Set Host Position: (7.6, 0.7, 17.0)
+2025-03-18 15:49:44,031 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:44,031 - __main__ - INFO - Set Host Position: (7.5, 0.7, 17.2)
+2025-03-18 15:49:44,073 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:44,073 - __main__ - INFO - Set Host Position: (7.4, 0.7, 17.5)
+2025-03-18 15:49:44,136 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:44,136 - __main__ - INFO - Set Host Position: (7.4, 0.7, 17.7)
+2025-03-18 15:49:44,189 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:44,189 - __main__ - INFO - Set Host Position: (7.4, 0.7, 18.0)
+2025-03-18 15:49:44,241 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:44,241 - __main__ - INFO - Set Host Position: (7.5, 0.7, 18.3)
+2025-03-18 15:49:44,284 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:44,285 - __main__ - INFO - Set Host Position: (7.5, 0.7, 18.5)
+2025-03-18 15:49:44,338 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:44,338 - __main__ - INFO - Set Host Position: (7.5, 0.7, 18.7)
+2025-03-18 15:49:44,390 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:44,390 - __main__ - INFO - Set Host Position: (7.4, 0.7, 19.0)
+2025-03-18 15:49:44,441 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:44,442 - __main__ - INFO - Set Host Position: (7.3, 0.7, 19.2)
+2025-03-18 15:49:44,494 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:44,494 - __main__ - INFO - Set Host Position: (7.1, 0.7, 19.4)
+2025-03-18 15:49:44,557 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:44,557 - __main__ - INFO - Set Host Position: (7.0, 0.7, 19.6)
+2025-03-18 15:49:44,661 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:44,663 - __main__ - INFO - Set Host Position: (6.8, 0.7, 19.9)
+2025-03-18 15:49:44,674 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:44,674 - __main__ - INFO - Set Host Position: (6.8, 0.7, 20.2)
+2025-03-18 15:49:44,779 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:44,780 - __main__ - INFO - Set Host Position: (6.8, 0.7, 20.5)
+2025-03-18 15:49:44,792 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:44,792 - __main__ - INFO - Set Host Position: (6.8, 0.7, 20.8)
+2025-03-18 15:49:44,844 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:44,844 - __main__ - INFO - Set Host Position: (6.8, 0.7, 21.1)
+2025-03-18 15:49:44,896 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:44,897 - __main__ - INFO - Set Host Position: (6.9, 0.7, 21.3)
+2025-03-18 15:49:44,958 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:44,958 - __main__ - INFO - Set Host Position: (6.9, 0.7, 21.6)
+2025-03-18 15:49:45,064 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:45,064 - __main__ - INFO - Set Host Position: (6.9, 0.7, 21.8)
+2025-03-18 15:49:45,107 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:45,108 - __main__ - INFO - Set Host Position: (6.9, 0.7, 22.0)
+2025-03-18 15:49:56,416 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:56,416 - __main__ - INFO - Set Host Position: (6.9, 0.7, 22.0)
+2025-03-18 15:49:56,431 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:56,433 - __main__ - INFO - Set Host Position: (6.9, 0.7, 22.1)
+2025-03-18 15:49:57,684 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:57,684 - __main__ - INFO - Set Host Position: (7.0, 0.7, 22.0)
+2025-03-18 15:49:57,717 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:57,717 - __main__ - INFO - Set Host Position: (7.0, 0.7, 22.0)
+2025-03-18 15:49:57,759 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:57,759 - __main__ - INFO - Set Host Position: (7.1, 0.7, 22.0)
+2025-03-18 15:49:57,790 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:57,790 - __main__ - INFO - Set Host Position: (7.2, 0.7, 22.0)
+2025-03-18 15:49:57,832 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:57,832 - __main__ - INFO - Set Host Position: (7.3, 0.7, 22.0)
+2025-03-18 15:49:57,874 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:57,874 - __main__ - INFO - Set Host Position: (7.5, 0.7, 21.9)
+2025-03-18 15:49:57,905 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:57,906 - __main__ - INFO - Set Host Position: (7.6, 0.7, 21.9)
+2025-03-18 15:49:57,937 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:57,937 - __main__ - INFO - Set Host Position: (7.8, 0.7, 21.8)
+2025-03-18 15:49:57,979 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:57,979 - __main__ - INFO - Set Host Position: (8.0, 0.7, 21.7)
+2025-03-18 15:49:58,021 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,021 - __main__ - INFO - Set Host Position: (8.1, 0.7, 21.7)
+2025-03-18 15:49:58,052 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,053 - __main__ - INFO - Set Host Position: (8.2, 0.7, 21.5)
+2025-03-18 15:49:58,095 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,095 - __main__ - INFO - Set Host Position: (8.3, 0.7, 21.4)
+2025-03-18 15:49:58,127 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,127 - __main__ - INFO - Set Host Position: (8.4, 0.7, 21.2)
+2025-03-18 15:49:58,168 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,168 - __main__ - INFO - Set Host Position: (8.4, 0.7, 21.0)
+2025-03-18 15:49:58,200 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,201 - __main__ - INFO - Set Host Position: (8.5, 0.7, 20.9)
+2025-03-18 15:49:58,242 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,242 - __main__ - INFO - Set Host Position: (8.6, 0.7, 20.7)
+2025-03-18 15:49:58,274 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,274 - __main__ - INFO - Set Host Position: (8.7, 0.7, 20.5)
+2025-03-18 15:49:58,316 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,317 - __main__ - INFO - Set Host Position: (8.8, 0.7, 20.4)
+2025-03-18 15:49:58,358 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,358 - __main__ - INFO - Set Host Position: (8.9, 0.7, 20.3)
+2025-03-18 15:49:58,389 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,390 - __main__ - INFO - Set Host Position: (9.1, 0.7, 20.2)
+2025-03-18 15:49:58,432 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,432 - __main__ - INFO - Set Host Position: (9.2, 0.7, 20.0)
+2025-03-18 15:49:58,474 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,474 - __main__ - INFO - Set Host Position: (9.3, 0.7, 19.8)
+2025-03-18 15:49:58,516 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,516 - __main__ - INFO - Set Host Position: (9.3, 0.7, 19.6)
+2025-03-18 15:49:58,558 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,558 - __main__ - INFO - Set Host Position: (9.3, 0.7, 19.4)
+2025-03-18 15:49:58,599 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,599 - __main__ - INFO - Set Host Position: (9.3, 0.7, 19.2)
+2025-03-18 15:49:58,641 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,641 - __main__ - INFO - Set Host Position: (9.3, 0.7, 19.0)
+2025-03-18 15:49:58,672 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,672 - __main__ - INFO - Set Host Position: (9.2, 0.7, 18.8)
+2025-03-18 15:49:58,725 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,726 - __main__ - INFO - Set Host Position: (9.2, 0.7, 18.6)
+2025-03-18 15:49:58,768 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,768 - __main__ - INFO - Set Host Position: (9.2, 0.7, 18.4)
+2025-03-18 15:49:58,810 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,810 - __main__ - INFO - Set Host Position: (9.1, 0.7, 18.2)
+2025-03-18 15:49:58,852 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,852 - __main__ - INFO - Set Host Position: (9.0, 0.7, 18.1)
+2025-03-18 15:49:58,904 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,904 - __main__ - INFO - Set Host Position: (8.8, 0.7, 17.9)
+2025-03-18 15:49:58,946 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:58,947 - __main__ - INFO - Set Host Position: (8.7, 0.7, 17.6)
+2025-03-18 15:49:58,999 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:59,000 - __main__ - INFO - Set Host Position: (8.7, 0.7, 17.4)
+2025-03-18 15:49:59,052 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:59,052 - __main__ - INFO - Set Host Position: (8.7, 0.7, 17.1)
+2025-03-18 15:49:59,104 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:59,104 - __main__ - INFO - Set Host Position: (8.8, 0.7, 16.9)
+2025-03-18 15:49:59,157 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:59,157 - __main__ - INFO - Set Host Position: (8.9, 0.7, 16.6)
+2025-03-18 15:49:59,209 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:59,210 - __main__ - INFO - Set Host Position: (9.0, 0.7, 16.4)
+2025-03-18 15:49:59,262 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:59,262 - __main__ - INFO - Set Host Position: (9.0, 0.7, 16.2)
+2025-03-18 15:49:59,314 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:59,314 - __main__ - INFO - Set Host Position: (9.1, 0.7, 15.9)
+2025-03-18 15:49:59,366 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:59,367 - __main__ - INFO - Set Host Position: (9.2, 0.7, 15.7)
+2025-03-18 15:49:59,418 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:59,419 - __main__ - INFO - Set Host Position: (9.2, 0.7, 15.4)
+2025-03-18 15:49:59,470 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:59,470 - __main__ - INFO - Set Host Position: (9.2, 0.7, 15.2)
+2025-03-18 15:49:59,523 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:59,523 - __main__ - INFO - Set Host Position: (9.1, 0.7, 14.9)
+2025-03-18 15:49:59,575 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:59,575 - __main__ - INFO - Set Host Position: (9.0, 0.7, 14.7)
+2025-03-18 15:49:59,627 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:59,628 - __main__ - INFO - Set Host Position: (8.8, 0.7, 14.5)
+2025-03-18 15:49:59,680 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:59,681 - __main__ - INFO - Set Host Position: (8.6, 0.7, 14.4)
+2025-03-18 15:49:59,743 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:59,743 - __main__ - INFO - Set Host Position: (8.4, 0.7, 14.2)
+2025-03-18 15:49:59,795 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:59,796 - __main__ - INFO - Set Host Position: (8.2, 0.7, 14.1)
+2025-03-18 15:49:59,847 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:59,847 - __main__ - INFO - Set Host Position: (7.9, 0.7, 14.0)
+2025-03-18 15:49:59,899 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:59,900 - __main__ - INFO - Set Host Position: (7.7, 0.7, 13.9)
+2025-03-18 15:49:59,951 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:49:59,952 - __main__ - INFO - Set Host Position: (7.6, 0.7, 13.8)
+2025-03-18 15:50:00,013 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:50:00,014 - __main__ - INFO - Set Host Position: (7.5, 0.7, 13.7)
+2025-03-18 15:50:00,066 - __main__ - DEBUG - Decoded opcode: 0002
+2025-03-18 15:50:00,066 - __main__ - INFO - Set Host Position: (7.5, 0.7, 13.7)
