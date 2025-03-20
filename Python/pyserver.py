@@ -59,7 +59,7 @@ def ReceiveDataContinuous():
 
 def SignalServer():
     logger.debug("Signaling Server session to Unity.")
-    sock.SendData('Set session as server.')
+    sock.SendData('0000')
 
 isRunning = True
 
@@ -79,8 +79,9 @@ if not server_ip or not server_port:
     input(f"{Fore.RED}Invalid server IP or Port. Verify config.INI{Style.RESET_ALL}")
     exit()
 
-logger.info(f"Server address: {Fore.CYAN}{server_ip}{Style.RESET_ALL}")
-logger.info(f"Server port: {Fore.CYAN}{server_port}{Style.RESET_ALL}")
+if verbose:
+    logger.info(f"Server address: {Fore.CYAN}{server_ip}{Style.RESET_ALL}")
+    logger.info(f"Server port: {Fore.CYAN}{server_port}{Style.RESET_ALL}")
 
 # Initialization: Server Socket, Clients Object, Communication Mode
 

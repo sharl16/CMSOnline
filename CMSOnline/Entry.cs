@@ -33,7 +33,7 @@ namespace CMSOnline
             if (isInitialized)
             {
                 UpdatePlayerPosition();
-            } 
+            }
         }
 
         public override void OnApplicationQuit()
@@ -156,7 +156,7 @@ namespace CMSOnline
                 if (newPosition != DecoyPlayerPosition)
                 {
                     DecoyPlayerObject.transform.position = newPosition;
-                }                
+                }
                 return;
             }
 
@@ -185,7 +185,7 @@ namespace CMSOnline
                 return;
             }
 
-            if (input == "Set session as server.") // Server
+            if (input == "0000") // Server
             {
                 if (sessionType != "Not Set")
                 {
@@ -194,6 +194,20 @@ namespace CMSOnline
                     return;
                 }
                 sessionType = "Server";
+                MelonLogger.Msg($"Set sessionType to {sessionType}, session acting as Server");
+                SendData("Sucessfully set sessionType to Server");
+                return;
+            }
+
+            if (input == "0001") // Client
+            {
+                if (sessionType != "Not Set")
+                {
+                    MelonLogger.Msg($"sessionType is already set to {sessionType}. Cannot set Session to {input}.");
+                    SendData($"Failed to set sessionType: sessionType is already set to {sessionType}. Cannot set Session to {input}.");
+                    return;
+                }
+                sessionType = "Client";
                 MelonLogger.Msg($"Set sessionType to {sessionType}, session acting as Server");
                 SendData("Sucessfully set sessionType to Server");
                 return;
@@ -224,19 +238,16 @@ namespace CMSOnline
         void GeneratePlayerGameObject()
         {
             DecoyPlayerObject = GameObject.CreatePrimitive(PrimitiveType.Capsule);
-            Rigidbody rb = DecoyPlayerObject.AddComponent<Rigidbody>();
-            rb.isKinematic = true;
-            DecoyPlayerObject.transform.position = Camera.main.transform.position;
-            DecoyPlayerObject.transform.rotation = Camera.main.transform.rotation;
-            DecoyPlayerObject.GetComponent<Collider>().enabled = false; // Disable GameObject collision to prevent weird behavior.
-            DecoyPlayerObject.layer = LayerMask.NameToLayer("Default");
-            MeshRenderer renderer = DecoyPlayerObject.GetComponent<MeshRenderer>();
+            DecoyPlayerObject.name = "DecoyHostPlayerObject";
+
+            // Use HDRP Shader (Otherwise object will be invisible!)
+            Material hdrpMaterial = new Material(Shader.Find("HDRP/Lit"));
+            hdrpMaterial.color = Color.yellow;
+            Renderer renderer = DecoyPlayerObject.GetComponent<Renderer>();
             if (renderer != null)
             {
-                renderer.material.color = Color.red; 
+                renderer.material = hdrpMaterial;
             }
-            DecoyPlayerObject.transform.localScale = new Vector3(1, 1, 1);
-            DecoyPlayerObject.name = "DecoyHostPlayerObject";
         }
 
         void LocatePlayerObject()
