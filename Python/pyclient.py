@@ -129,6 +129,7 @@ def handle_udp_data(data):
         logger.info(f"Set Client Position: {position}")
         nPosition = f"0005:{position}"
         client_socket.sendall(nPosition.encode('utf-8'))
+        print(f"Sent: {nPosition}")
 
 def handle_server():
     while True:

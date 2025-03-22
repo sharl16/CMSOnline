@@ -25,6 +25,7 @@ namespace CMSOnline
                 LocatePlayerObject();
                 GeneratePlayerGameObject();
                 isInitialized = true;
+                SendData("0006"); 
             }
         }
 
@@ -153,10 +154,12 @@ namespace CMSOnline
                 float convertedPosY = ConvertStringToFloat(posY);
                 float convertedPosZ = ConvertStringToFloat(posZ);
                 Vector3 newPosition = new Vector3(convertedPosX, convertedPosY, convertedPosZ);
-                if (newPosition != DecoyPlayerPosition)
+                if (Vector3.Distance(newPosition, DecoyPlayerObject.transform.localPosition) > 0.01f)
                 {
-                    DecoyPlayerObject.transform.position = newPosition;
+                    dpRigidBody.MovePosition(newPosition);
+                    return;
                 }
+                MelonLogger.Msg("No significant movement, ignoring position change.");
                 return;
             }
 
@@ -178,10 +181,12 @@ namespace CMSOnline
                 float convertedPosY = ConvertStringToFloat(posY);
                 float convertedPosZ = ConvertStringToFloat(posZ);
                 Vector3 newPosition = new Vector3(convertedPosX, convertedPosY, convertedPosZ);
-                if (newPosition != DecoyPlayerPosition)
+                if (Vector3.Distance(newPosition, DecoyPlayerObject.transform.localPosition) > 0.01f) 
                 {
-                    DecoyPlayerObject.transform.position = newPosition;
+                    dpRigidBody.MovePosition(newPosition);
+                    return;
                 }
+                MelonLogger.Msg("No significant movement, ignoring position change.");
                 return;
             }
 
@@ -195,6 +200,7 @@ namespace CMSOnline
                 }
                 sessionType = "Server";
                 MelonLogger.Msg($"Set sessionType to {sessionType}, session acting as Server");
+                DecoyPlayerObject.name = "DecoyClientPlayerObject";
                 SendData("Sucessfully set sessionType to Server");
                 return;
             }
@@ -208,8 +214,9 @@ namespace CMSOnline
                     return;
                 }
                 sessionType = "Client";
-                MelonLogger.Msg($"Set sessionType to {sessionType}, session acting as Server");
-                SendData("Sucessfully set sessionType to Server");
+                MelonLogger.Msg($"Set sessionType to {sessionType}, session acting as Client");
+                DecoyPlayerObject.name = "DecoyHostPlayerObject";
+                SendData("Sucessfully set sessionType to Client");
                 return;
             }
 
@@ -230,19 +237,23 @@ namespace CMSOnline
         // Additional Logic for CMS Online.
 
         GameObject DecoyPlayerObject;
+        Rigidbody dpRigidBody;
 
         public string sessionType = "Not Set";
 
-        Vector3 DecoyPlayerPosition;
 
         void GeneratePlayerGameObject()
         {
             DecoyPlayerObject = GameObject.CreatePrimitive(PrimitiveType.Capsule);
-            DecoyPlayerObject.name = "DecoyHostPlayerObject";
+            // RigidBody
+            dpRigidBody = DecoyPlayerObject.AddComponent<Rigidbody>();
+            dpRigidBody.isKinematic = true;
 
             // Use HDRP Shader (Otherwise object will be invisible!)
             Material hdrpMaterial = new Material(Shader.Find("HDRP/Lit"));
             hdrpMaterial.color = Color.yellow;
+
+
             Renderer renderer = DecoyPlayerObject.GetComponent<Renderer>();
             if (renderer != null)
             {
@@ -290,7 +301,6 @@ namespace CMSOnline
                     MelonLogger.Msg($"New Client Position (Vector3): {playerPosition.ToString()}");
                     SendData($"0003:{playerPosition.ToString()}");
                 }
-
             }
 
             //if (Vector3.Distance(playerPosition, playerObject.transform.position) > 0.01f)
