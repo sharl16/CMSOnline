@@ -164,7 +164,7 @@ namespace CMSOnline
             {
                 if (sessionType == "Client")
                 {
-                    MelonLogger.Msg($"OP: {decodedOpCode} is executable on client-side only!");
+                    MelonLogger.Msg($"OP: {decodedOpCode} is executable on server-side only!");
                     return;
                 }
                 MelonLogger.Msg($"Raw Position: {input}");
@@ -248,6 +248,11 @@ namespace CMSOnline
             {
                 renderer.material = hdrpMaterial;
             }
+            Collider collider = DecoyPlayerObject.GetComponent<Collider>();
+            if (collider != null)
+            {
+                collider.enabled = false;
+            }
         }
 
         void LocatePlayerObject()
@@ -275,8 +280,17 @@ namespace CMSOnline
             if (Vector3.Distance(playerPosition, Camera.main.transform.position) > 0.01f)
             {
                 playerPosition = Camera.main.transform.position;
-                MelonLogger.Msg($"New Host Position (Vector3): {playerPosition.ToString()}");
-                SendData($"0002:{playerPosition.ToString()}");
+                if (sessionType == "Server")
+                {
+                    MelonLogger.Msg($"New Host Position (Vector3): {playerPosition.ToString()}");
+                    SendData($"0002:{playerPosition.ToString()}");
+                }
+                if (sessionType == "Client")
+                {
+                    MelonLogger.Msg($"New Client Position (Vector3): {playerPosition.ToString()}");
+                    SendData($"0003:{playerPosition.ToString()}");
+                }
+
             }
 
             //if (Vector3.Distance(playerPosition, playerObject.transform.position) > 0.01f)

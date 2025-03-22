@@ -1,3 +1,5 @@
+# Initialization 
+
 import time
 import threading
 
@@ -5,8 +7,6 @@ import socket
 import configparser
 
 import logging
-
-# Initialization (shared)
 
 from colorama import init as colorama_init
 from colorama import Fore
@@ -53,7 +53,7 @@ def ReceiveDataContinuous():
     while True:
         received_data = sock.ReadReceivedData()
         if received_data:
-            print(f"Received: {received_data}")
+            print(f"Received from UDP: {received_data}")
             handle_udp_data(received_data)
         time.sleep(0.01)
 
@@ -65,8 +65,6 @@ isRunning = True
 
 thread = threading.Thread(target=ReceiveDataContinuous)
 thread.start()
-
-SignalServer()
 
 # Server:
 
@@ -128,15 +126,23 @@ def start_server():
 server_thread = threading.Thread(target=start_server)
 server_thread.start()
 
-def handle_udp_data(data):
+def handle_udp_data(data): 
     opcode = data[:4]
     logger.debug(f"Decoded opcode: {opcode}")
+    if opcode == "0006":
+        # CMSOnline.dll is ready.
+        SignalServer()
     if opcode == "0002":
         # Host position moved
         position = data[5:]
         logger.info(f"Set Host Position: {position}")
-        sendToClients(f"0004:{position}")
         sock.SendData(f"0004:{position}")
+        sendToClients(f"0004:{position}")
+    if opcode == "0005":
+        # Client position moved
+        position = data[5:]
+        logger.info(f"Set Client Position: {position}")
+        sock.SendData(f"0005:{position}")
 
 def handle_client(client_socket):
     while True:
@@ -145,7 +151,8 @@ def handle_client(client_socket):
             if not data:
                 break
             decodedData = data.decode('utf-8') 
-            logger.info(f"Received: {Fore.MAGENTA}{decodedData}{Style.RESET_ALL}")        
+            logger.info(f"Received from remote: {Fore.MAGENTA}{decodedData}{Style.RESET_ALL}")        
+            handle_udp_data(decodedData)
         except Exception as e:
             logger.error(f"{Fore.RED}{e}{Style.RESET_ALL}")
             break
