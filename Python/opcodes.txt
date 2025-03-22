@@ -5,3 +5,4 @@
 0004: Set Host Position To
 0005: Set Client Position To
 0006: CMSOnline.dll is ready to receive input.
+0007: Send shared save at server start.

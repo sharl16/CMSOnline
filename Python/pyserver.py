@@ -2,6 +2,7 @@
 
 import time
 import threading
+import os
 
 import socket
 import configparser
@@ -169,6 +170,20 @@ def sendToClients(message):
 
 if communicationMode == 'MANUAL':
     logger.info(f"{Fore.LIGHTRED_EX}MANUAL communication mode is ON. You can bypass the event loop and send packets directly.{Style.RESET_ALL}")
+
+def send_shared_save():
+    server_save_name = config['Server'].get('shared_save')
+    app_data_path = os.getenv('APPDATA')
+    save_path = os.path.join(app_data_path, r'LocalLow', r'Red Dot Games', r'Car Mechanic Simulator 2021', r'Save', r'profile1.cms21b')
+    server_save_path = os.path.join(save_path, server_save_name)
+    try:
+        with open(save_path, 'rb') as save:
+            save_data = save.read()
+            sendToClients(f"0007:{len(save_data)}".encode('utf-8') + save_data)
+            logger.info(f"{Fore.LIGHTGREEN_EX}Sent Shared Save to clients.{Style.RESET_ALL}")
+            logger.debug(f"{server_save_name} data: {save_data}")
+    except Exception as e:
+        logger.error(f":Could not send shared save to clients: {e}")
 
 print("===============================")
 

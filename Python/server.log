@@ -80156,3 +80156,167 @@
 2025-03-22 17:35:33,908 - __main__ - DEBUG - Decoded opcode: 0002
 2025-03-22 17:35:33,909 - __main__ - INFO - Set Host Position: (-6.3, 1.5, 20.6)
 2025-03-22 17:35:33,909 - __main__ - INFO - Sent: [35m0004:(-6.3, 1.5, 20.6)[0m
+2025-03-22 17:50:33,250 - __main__ - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-22 17:50:33,253 - __main__ - INFO - Server address: [36m0.0.0.0[0m
+2025-03-22 17:50:33,253 - __main__ - INFO - Server port: [36m9000[0m
+2025-03-22 17:50:33,253 - __main__ - INFO - [36mWhitelist is enabled![0m
+2025-03-22 17:50:33,253 - __main__ - DEBUG - Whitelisted IPs: [36m['100.65.252.103'][0m
+2025-03-22 17:50:33,255 - __main__ - INFO - [94mActing as Server![0m
+2025-03-22 17:50:33,255 - __main__ - ERROR - :Could not send shared save to clients: [Errno 2] No such file or directory: 'C:\\Users\\Nick\\AppData\\Roaming\\LocalLow\\Red Dot Games\\Car Mechanic Simulator 2021\\Save\\profile1.cms21b'
+2025-03-22 17:50:33,255 - __main__ - INFO - Server listening on [36m0.0.0.0:9000[0m
+2025-03-22 17:50:59,803 - __main__ - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-22 17:50:59,805 - __main__ - INFO - Server address: [36m0.0.0.0[0m
+2025-03-22 17:50:59,805 - __main__ - INFO - Server port: [36m9000[0m
+2025-03-22 17:50:59,805 - __main__ - INFO - [36mWhitelist is enabled![0m
+2025-03-22 17:50:59,806 - __main__ - DEBUG - Whitelisted IPs: [36m['100.65.252.103'][0m
+2025-03-22 17:50:59,806 - __main__ - INFO - [94mActing as Server![0m
+2025-03-22 17:50:59,806 - __main__ - ERROR - :Could not send shared save to clients: [Errno 2] No such file or directory: 'C:\\Users\\Nick\\AppData\\Roaming\\LocalLow\\Red Dot Games\\Car Mechanic Simulator 2021\\Save\\profile1.cms21b'
+2025-03-22 17:50:59,806 - __main__ - INFO - Server listening on [36m0.0.0.0:9000[0m
+2025-03-22 17:51:21,591 - __main__ - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-22 17:51:21,593 - __main__ - INFO - Server address: [36m0.0.0.0[0m
+2025-03-22 17:51:21,593 - __main__ - INFO - Server port: [36m9000[0m
+2025-03-22 17:51:21,593 - __main__ - INFO - [36mWhitelist is enabled![0m
+2025-03-22 17:51:21,594 - __main__ - DEBUG - Whitelisted IPs: [36m['100.65.252.103'][0m
+2025-03-22 17:51:21,594 - __main__ - INFO - [94mActing as Server![0m
+2025-03-22 17:51:21,594 - __main__ - ERROR - :Could not send shared save to clients: [Errno 2] No such file or directory: 'C:\\Users\\Nick\\AppData\\Roaming\\LocalLow\\Red Dot Games\\Car Mechanic Simulator 2021\\Save\\profile1.cms21b'
+2025-03-22 17:51:21,594 - __main__ - INFO - Server listening on [36m0.0.0.0:9000[0m
+2025-03-22 17:52:54,391 - __main__ - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-22 17:52:54,394 - __main__ - INFO - Server address: [36m0.0.0.0[0m
+2025-03-22 17:52:54,394 - __main__ - INFO - Server port: [36m9000[0m
+2025-03-22 17:52:54,394 - __main__ - INFO - [36mWhitelist is enabled![0m
+2025-03-22 17:52:54,394 - __main__ - DEBUG - Whitelisted IPs: [36m['100.65.252.103'][0m
+2025-03-22 17:52:54,395 - __main__ - INFO - [94mActing as Server![0m
+2025-03-22 17:52:54,396 - __main__ - ERROR - :Could not send shared save to clients: [Errno 2] No such file or directory: 'C:\\Users\\Nick\\AppData\\Roaming\\LocalLow\\Red Dot Games\\Car Mechanic Simulator 2021\\Save\\profile1.cms21b'
+2025-03-22 23:33:05,209 - pyserver - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-22 23:33:05,209 - pyserver - INFO - Server address: [36m0.0.0.0[0m
+2025-03-22 23:33:05,209 - pyserver - INFO - Server port: [36m9000[0m
+2025-03-22 23:33:05,209 - pyserver - INFO - [36mWhitelist is enabled![0m
+2025-03-22 23:33:05,209 - pyserver - DEBUG - Whitelisted IPs: [36m['100.65.252.103'][0m
+2025-03-22 23:33:05,209 - pyserver - INFO - [94mActing as Server![0m
+2025-03-22 23:33:05,209 - pyserver - INFO - Server listening on [36m0.0.0.0:9000[0m
+2025-03-22 23:33:29,913 - pyserver - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-22 23:33:29,916 - pyserver - INFO - Server address: [36m0.0.0.0[0m
+2025-03-22 23:33:29,916 - pyserver - INFO - Server port: [36m9000[0m
+2025-03-22 23:33:29,916 - pyserver - INFO - [36mWhitelist is enabled![0m
+2025-03-22 23:33:29,916 - pyserver - DEBUG - Whitelisted IPs: [36m['100.65.252.103'][0m
+2025-03-22 23:33:29,916 - pyserver - INFO - [94mActing as Server![0m
+2025-03-22 23:33:29,917 - pyserver - INFO - Server listening on [36m0.0.0.0:9000[0m
+2025-03-22 23:34:29,450 - pyserver - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-22 23:34:29,453 - pyserver - INFO - Server address: [36m0.0.0.0[0m
+2025-03-22 23:34:29,453 - pyserver - INFO - Server port: [36m9000[0m
+2025-03-22 23:34:29,453 - pyserver - INFO - [36mWhitelist is enabled![0m
+2025-03-22 23:34:29,453 - pyserver - DEBUG - Whitelisted IPs: [36m['100.65.252.103'][0m
+2025-03-22 23:34:29,453 - pyserver - INFO - [94mActing as Server![0m
+2025-03-22 23:34:29,454 - pyserver - INFO - Server listening on [36m0.0.0.0:9000[0m
+2025-03-22 23:34:45,696 - pyserver - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-22 23:34:45,698 - pyserver - INFO - Server address: [36m0.0.0.0[0m
+2025-03-22 23:34:45,698 - pyserver - INFO - Server port: [36m9000[0m
+2025-03-22 23:34:45,698 - pyserver - INFO - [36mWhitelist is enabled![0m
+2025-03-22 23:34:45,698 - pyserver - DEBUG - Whitelisted IPs: [36m['100.65.252.103'][0m
+2025-03-22 23:34:45,699 - pyserver - INFO - [94mActing as Server![0m
+2025-03-22 23:34:45,700 - pyserver - INFO - Server listening on [36m0.0.0.0:9000[0m
+2025-03-22 23:34:51,709 - pyclient - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-22 23:34:51,711 - pyclient - INFO - Server address: [36m100.65.252.103[0m
+2025-03-22 23:34:51,711 - pyclient - INFO - Server port: [36m9000[0m
+2025-03-22 23:46:39,826 - pyserver - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-22 23:46:39,828 - pyserver - INFO - Server address: [36m0.0.0.0[0m
+2025-03-22 23:46:39,828 - pyserver - INFO - Server port: [36m9000[0m
+2025-03-22 23:46:39,828 - pyserver - INFO - [36mWhitelist is enabled![0m
+2025-03-22 23:46:39,828 - pyserver - DEBUG - Whitelisted IPs: [36m['100.65.252.103'][0m
+2025-03-22 23:46:39,828 - pyserver - INFO - [94mActing as Server![0m
+2025-03-22 23:46:39,829 - pyserver - INFO - Server listening on [36m0.0.0.0:9000[0m
+2025-03-22 23:47:21,256 - pyserver - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-22 23:47:21,258 - pyserver - INFO - Server address: [36m0.0.0.0[0m
+2025-03-22 23:47:21,258 - pyserver - INFO - Server port: [36m9000[0m
+2025-03-22 23:47:21,259 - pyserver - INFO - [36mWhitelist is enabled![0m
+2025-03-22 23:47:21,259 - pyserver - DEBUG - Whitelisted IPs: [36m['100.65.252.103'][0m
+2025-03-22 23:47:21,259 - pyserver - INFO - [94mActing as Server![0m
+2025-03-22 23:47:21,259 - pyserver - INFO - Server listening on [36m0.0.0.0:9000[0m
+2025-03-22 23:47:39,158 - pyclient - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-22 23:47:39,160 - pyclient - INFO - Server address: [36m100.65.252.103[0m
+2025-03-22 23:47:39,161 - pyclient - INFO - Server port: [36m9000[0m
+2025-03-23 00:16:08,443 - pyserver - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-23 00:16:08,445 - pyserver - INFO - Server address: [36m0.0.0.0[0m
+2025-03-23 00:16:08,445 - pyserver - INFO - Server port: [36m9000[0m
+2025-03-23 00:16:08,445 - pyserver - INFO - [36mWhitelist is enabled![0m
+2025-03-23 00:16:08,446 - pyserver - DEBUG - Whitelisted IPs: [36m['100.65.252.103'][0m
+2025-03-23 00:16:08,446 - pyserver - INFO - [94mActing as Server![0m
+2025-03-23 00:16:08,446 - pyserver - INFO - Server listening on [36m0.0.0.0:9000[0m
+2025-03-23 00:17:09,415 - pyserver - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-23 00:17:09,416 - pyserver - INFO - Server address: [36m0.0.0.0[0m
+2025-03-23 00:17:09,416 - pyserver - INFO - Server port: [36m9000[0m
+2025-03-23 00:17:09,416 - pyserver - INFO - [36mWhitelist is enabled![0m
+2025-03-23 00:17:09,416 - pyserver - DEBUG - Whitelisted IPs: [36m['100.65.252.103'][0m
+2025-03-23 00:17:09,416 - pyserver - INFO - [94mActing as Server![0m
+2025-03-23 00:17:09,418 - pyserver - INFO - Server listening on [36m0.0.0.0:9000[0m
+2025-03-23 00:17:35,503 - pyserver - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-23 00:17:35,505 - pyserver - INFO - Server address: [36m0.0.0.0[0m
+2025-03-23 00:17:35,505 - pyserver - INFO - Server port: [36m9000[0m
+2025-03-23 00:17:35,505 - pyserver - INFO - [36mWhitelist is enabled![0m
+2025-03-23 00:17:35,505 - pyserver - DEBUG - Whitelisted IPs: [36m['100.65.252.103'][0m
+2025-03-23 00:17:35,505 - pyserver - INFO - [94mActing as Server![0m
+2025-03-23 00:17:35,506 - pyserver - INFO - Server listening on [36m0.0.0.0:9000[0m
+2025-03-23 00:18:00,810 - pyserver - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-23 00:18:00,810 - pyserver - INFO - Server address: [36m0.0.0.0[0m
+2025-03-23 00:18:00,810 - pyserver - INFO - Server port: [36m9000[0m
+2025-03-23 00:18:00,810 - pyserver - INFO - [36mWhitelist is enabled![0m
+2025-03-23 00:18:00,810 - pyserver - DEBUG - Whitelisted IPs: [36m['100.65.252.103'][0m
+2025-03-23 00:18:00,810 - pyserver - INFO - [94mActing as Server![0m
+2025-03-23 00:18:00,810 - pyserver - INFO - Server listening on [36m0.0.0.0:9000[0m
+2025-03-23 00:21:31,195 - pyserver - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-23 00:21:31,197 - pyserver - INFO - Server address: [36m0.0.0.0[0m
+2025-03-23 00:21:31,197 - pyserver - INFO - Server port: [36m9000[0m
+2025-03-23 00:21:31,197 - pyserver - INFO - [36mWhitelist is enabled![0m
+2025-03-23 00:21:31,198 - pyserver - DEBUG - Whitelisted IPs: [36m['100.65.252.103'][0m
+2025-03-23 00:21:31,198 - pyserver - INFO - [94mActing as Server![0m
+2025-03-23 00:21:31,198 - pyserver - INFO - Server listening on [36m0.0.0.0:9000[0m
+2025-03-23 00:22:39,977 - pyserver - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-23 00:22:39,979 - pyserver - INFO - Server address: [36m0.0.0.0[0m
+2025-03-23 00:22:39,979 - pyserver - INFO - Server port: [36m9000[0m
+2025-03-23 00:22:39,980 - pyserver - INFO - [36mWhitelist is enabled![0m
+2025-03-23 00:22:39,980 - pyserver - DEBUG - Whitelisted IPs: [36m['100.65.252.103'][0m
+2025-03-23 00:22:39,980 - pyserver - INFO - [94mActing as Server![0m
+2025-03-23 00:22:39,981 - pyserver - INFO - Server listening on [36m0.0.0.0:9000[0m
+2025-03-23 00:23:09,265 - pyserver - DEBUG - Decoded opcode: 0006
+2025-03-23 00:23:09,265 - pyserver - DEBUG - Signaling Server session to Unity.
+2025-03-23 00:23:09,276 - pyserver - DEBUG - Decoded opcode: Suce
+2025-03-23 00:23:09,582 - pyserver - DEBUG - Decoded opcode: 0002
+2025-03-23 00:23:09,583 - pyserver - INFO - Set Host Position: (17.2, 1.5, 17.3)
+2025-03-23 00:23:16,353 - pyserver - DEBUG - Decoded opcode: 0002
+2025-03-23 00:23:16,354 - pyserver - INFO - Set Host Position: (-1.5, 1.7, -5.7)
+2025-03-23 00:23:16,407 - pyserver - DEBUG - Decoded opcode: 0002
+2025-03-23 00:23:16,408 - pyserver - INFO - Set Host Position: (-1.5, 1.6, -5.7)
+2025-03-23 00:23:28,989 - pyserver - DEBUG - Decoded opcode: 0002
+2025-03-23 00:23:28,989 - pyserver - INFO - Set Host Position: (-1.5, 1.6, -5.7)
+2025-03-23 00:23:29,031 - pyserver - DEBUG - Decoded opcode: 0002
+2025-03-23 00:23:29,031 - pyserver - INFO - Set Host Position: (-1.5, 1.6, -5.6)
+2025-03-23 00:23:29,073 - pyserver - DEBUG - Decoded opcode: 0002
+2025-03-23 00:23:29,073 - pyserver - INFO - Set Host Position: (-1.5, 1.6, -5.5)
+2025-03-23 00:23:29,115 - pyserver - DEBUG - Decoded opcode: 0002
+2025-03-23 00:23:29,116 - pyserver - INFO - Set Host Position: (-1.5, 1.6, -5.3)
+2025-03-23 00:23:29,158 - pyserver - DEBUG - Decoded opcode: 0002
+2025-03-23 00:23:29,158 - pyserver - INFO - Set Host Position: (-1.5, 1.6, -5.1)
+2025-03-23 00:23:29,221 - pyserver - DEBUG - Decoded opcode: 0002
+2025-03-23 00:23:29,221 - pyserver - INFO - Set Host Position: (-1.6, 1.6, -4.9)
+2025-03-23 00:23:29,242 - pyserver - DEBUG - Decoded opcode: 0002
+2025-03-23 00:23:29,243 - pyserver - INFO - Set Host Position: (-1.6, 1.6, -4.7)
+2025-03-23 00:23:29,283 - pyserver - DEBUG - Decoded opcode: 0002
+2025-03-23 00:23:29,284 - pyserver - INFO - Set Host Position: (-1.6, 1.6, -4.5)
+2025-03-23 00:23:29,336 - pyserver - DEBUG - Decoded opcode: 0002
+2025-03-23 00:23:29,336 - pyserver - INFO - Set Host Position: (-1.6, 1.6, -4.3)
+2025-03-23 00:23:29,379 - pyserver - DEBUG - Decoded opcode: 0002
+2025-03-23 00:23:29,379 - pyserver - INFO - Set Host Position: (-1.6, 1.6, -4.0)
+2025-03-23 00:23:29,421 - pyserver - DEBUG - Decoded opcode: 0002
+2025-03-23 00:23:29,422 - pyserver - INFO - Set Host Position: (-1.6, 1.6, -3.8)
+2025-03-23 00:23:29,464 - pyserver - DEBUG - Decoded opcode: 0002
+2025-03-23 00:23:29,464 - pyserver - INFO - Set Host Position: (-1.6, 1.6, -3.6)
+2025-03-23 00:23:29,506 - pyserver - DEBUG - Decoded opcode: 0002
+2025-03-23 00:23:29,506 - pyserver - INFO - Set Host Position: (-1.7, 1.6, -3.4)
+2025-03-23 00:23:29,548 - pyserver - DEBUG - Decoded opcode: 0002
+2025-03-23 00:23:29,549 - pyserver - INFO - Set Host Position: (-1.7, 1.6, -3.3)
+2025-03-23 00:23:29,622 - pyserver - DEBUG - Decoded opcode: 0002
+2025-03-23 00:23:29,622 - pyserver - INFO - Set Host Position: (-1.7, 1.6, -3.2)
+2025-03-23 00:23:32,096 - pyserver - DEBUG - Decoded opcode: 0002
+2025-03-23 00:23:32,096 - pyserver - INFO - Set Host Position: (-1.7, 1.6, -3.1)
+2025-03-23 00:23:32,107 - pyserver - DEBUG - Decoded opcode: 0002
+2025-03-23 00:23:32,107 - pyserver - INFO - Set Host Position: (-1.7, 1.6, -3.1)
