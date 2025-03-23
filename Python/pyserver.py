@@ -3,9 +3,12 @@
 import time
 import threading
 import os
+import json
+import sys
 
 import socket
 import configparser
+import subprocess
 
 import logging
 
@@ -30,6 +33,8 @@ logger = logging.getLogger(__name__)
 logger.setLevel(logging.INFO)
 
 logger.debug(f"Logger active with level: {logging.getLevelName(logger.level)}")
+
+internalJson = "internal.json"
 
 config = configparser.ConfigParser()
 config.read('config.ini')
@@ -107,6 +112,10 @@ logger.info(f"{Fore.LIGHTBLUE_EX}Acting as Server!{Style.RESET_ALL}") # Successf
 
 # Event Loop
 
+sharedProfileName = None
+hostName = None
+clientName = None
+
 def start_server():
     server_socket.bind((server_ip, server_port))
     server_socket.listen(5)
@@ -115,7 +124,7 @@ def start_server():
     while True:
         client_socket, client_address = server_socket.accept()
         client_ip = client_address[0]
-        if not client_ip in whitelisted_addresses:
+        if not client_ip in whitelisted_addresses and whitelist_enabled:
             logger.warning(f"{Fore.YELLOW}IP: {client_address} is not in the whitelist. Terminating connection.{Style.RESET_ALL}")
             client_socket.close()
         else:
@@ -148,7 +157,7 @@ def handle_udp_data(data):
 def handle_client(client_socket):
     while True:
         try:
-            data = client_socket.recv(1024)
+            data = client_socket.recv(512000)
             if not data:
                 break
             decodedData = data.decode('utf-8') 
@@ -163,27 +172,52 @@ def handle_client(client_socket):
 def sendToClients(message):
     for client in connected_clients:    
         try:
-             client.send(message.encode('utf-8'))
-             logger.info(f"Sent: {Fore.MAGENTA}{message}{Style.RESET_ALL}")
+            if isinstance(message, bytes):  # binary data
+                client.sendall(b"BINARY:"+message)
+                logger.info(f"Sent Binary: {Fore.LIGHTCYAN_EX}{message[:20]}..{Style.RESET_ALL}")
+            else:  # string data
+                client.sendall(b"TEXT:"+message.encode('utf-8'))
+                logger.info(f"Sent: {Fore.MAGENTA}{message}{Style.RESET_ALL}")
+            
         except Exception as e:
             logger.error(f"{Fore.RED}Exception: {e}{Style.RESET_ALL}")
+
 
 if communicationMode == 'MANUAL':
     logger.info(f"{Fore.LIGHTRED_EX}MANUAL communication mode is ON. You can bypass the event loop and send packets directly.{Style.RESET_ALL}")
 
-def send_shared_save():
-    server_save_name = config['Server'].get('shared_save')
-    app_data_path = os.getenv('APPDATA')
-    save_path = os.path.join(app_data_path, r'LocalLow', r'Red Dot Games', r'Car Mechanic Simulator 2021', r'Save', r'profile1.cms21b')
-    server_save_path = os.path.join(save_path, server_save_name)
+def prepare_game():
+    logging.info("Preparing Game..")
+    logging.debug("Gathering usernames..")
+    hostName = config['Internal'].get('hostdecoyname')
+    logging.debug(f"Host username: {hostName}")
+
+    logging.debug("Gathering shared profile..")
+    sharedProfileName = config['Internal'].get('sharedprofile')
+    get_shared_profile(sharedProfileName)
+    sendToClients(f"0008:{hostName}")
+    logging.info(f"{Fore.CYAN}It is now safe to launch the game.{Style.RESET_ALL}")
     try:
-        with open(save_path, 'rb') as save:
+        game_path = r'C:\Games\Car Mechanic Simulator 2021\Car Mechanic Simulator 2021.exe'
+        # subprocess.Popen([game_path])
+    except Exception:
+        return
+
+def get_shared_profile(profileName):
+    app_data_path = os.getenv('APPDATA')
+    save_path = os.path.join(app_data_path.replace('Roaming', 'LocalLow'), r'Red Dot Games', r'Car Mechanic Simulator 2021', r'Save')
+    server_save_path = os.path.join(save_path, profileName)
+    try:
+        with open(server_save_path, 'rb') as save:
             save_data = save.read()
-            sendToClients(f"0007:{len(save_data)}".encode('utf-8') + save_data)
+            sendToClients(f"{len(save_data)}".encode('utf-8') + save_data)
             logger.info(f"{Fore.LIGHTGREEN_EX}Sent Shared Save to clients.{Style.RESET_ALL}")
-            logger.debug(f"{server_save_name} data: {save_data}")
+            logger.debug(f"{profileName} data: {save_data}")
     except Exception as e:
         logger.error(f":Could not send shared save to clients: {e}")
+
+time.sleep(10)
+prepare_game()
 
 print("===============================")
 

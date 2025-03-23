@@ -2,6 +2,7 @@
 
 import time
 import threading
+import os
 
 import socket
 import configparser
@@ -13,6 +14,10 @@ from colorama import Fore
 from colorama import Style
 
 import UDPComms as U
+import subprocess
+import sys
+
+import glob
 
 colorama_init()
 
@@ -68,16 +73,6 @@ thread.start()
 
 # Networking:
 
-import socket
-import threading
-import time
-
-from colorama import init as colorama_init
-from colorama import Fore
-from colorama import Style
-
-colorama_init()
-
 # Initialization: Server IP, Port, Client Socket
 
 peer_ip = config['Client'].get('peer_address')
@@ -130,17 +125,64 @@ def handle_udp_data(data):
         nPosition = f"0005:{position}"
         client_socket.sendall(nPosition.encode('utf-8'))
         print(f"Sent: {nPosition}")
+        # Received shared save binary as string
+    if opcode == "0008":
+        config.set('Internal', 'hostdecoyname', data[5:])
+
+def get_linux_game_path():
+    steam_path = os.path.expanduser("~/.steam/steam")
+    compatdata_path = os.path.join(steam_path, "steamapps", "compatdata")
+    gamefolder = glob.glob(os.path.join(compatdata_path, "*/pfx/drive_c/users/steamuser/AppData/LocalLow/Red Dot Games/Car Mechanic Simulator 2021/Save"))
+    if gamefolder:
+        return gamefolder[0]  
+    else:
+        return None  
+
+def write_shared_save(data):
+    name = config['Internal'].get('sharedprofile')
+    if sys.platform.startswith("linux"):
+        save_path = get_linux_game_path()
+        if not save_path:
+            logger.warning(f"{Fore.YELLOW}CMS21 Folder not found.{Style.RESET_ALL}")
+        client_save_path = os.path.join(save_path, name)
+    else:
+        app_data_path = os.getenv('APPDATA')
+        save_path = os.path.join(app_data_path.replace('Roaming', 'LocalLow'), r'Red Dot Games', r'Car Mechanic Simulator 2021', r'Save')
+        client_save_path = os.path.join(save_path, name)
+
+    logging.debug(f"Writing shared save to: {name}")
+    try:
+        with open(client_save_path, 'wb') as file:
+            file.write(data)
+    except Exception as e:
+        logging.error(f"{Fore.RED}Could not write shared save: {e}{Style.RESET_ALL}")
+        logging.info("Successfully written save data.")
+        logging.info(f"{Fore.CYAN}It is now safe to launch the game.{Style.RESET_ALL}")
+    try:
+        game_path = r'C:\Games\Car Mechanic Simulator 2021\Car Mechanic Simulator 2021.exe'
+        # subprocess.Popen([game_path])
+    except Exception:
+        return
+
 
 def handle_server():
     while True:
         try:
-            data = client_socket.recv(1024)
+            data = client_socket.recv(512000)
             if not data:
                 print(f"{Fore.YELLOW}Server disconnected!{Style.RESET_ALL}")
                 break
-            decodedData = data.decode('utf-8')
-            print(f"Received from remote: {Fore.MAGENTA}{decodedData}{Style.RESET_ALL}")
-            sock.SendData(decodedData)
+
+            if data.startswith(b"TEXT"):
+                decodedData = data[5:].decode('utf-8')
+                print(f"Received from remote (text): {Fore.MAGENTA}{decodedData}{Style.RESET_ALL}")
+                sock.SendData(decodedData)  
+            elif data.startswith(b"BINARY"):
+                binary_data = data[13:]
+                print(f"Received binary data: {Fore.LIGHTCYAN_EX}{binary_data[:20]}...{Style.RESET_ALL}")  
+                write_shared_save(binary_data)     
+            else:
+                print(f"{Fore.YELLOW}Unknown data format received!{Style.RESET_ALL}")
         except Exception as e:
             print(f"{Fore.RED}{e}{Style.RESET_ALL}")
             break

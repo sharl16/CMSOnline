@@ -1,72 +1,66 @@
 import tkinter as tk
 import sys
-import json
 import subprocess
+import configparser
 
-def initialize():
-    hostName = hostPlrName.get("1.0", "end-1c").strip()
-    clientName = clientPlrName.get("1.0", "end-1c").strip()
-    selectedProfile = mode.get()
+config = configparser.ConfigParser()
+config.read("config.ini")
 
-    data = {
-        "hostDecoyName" : hostName,
-        "clientDecoyName" : clientName,
-        "sharedProfile": selectedProfile
-    }
+def initialize(sessionType):
+    if sessionType == "Server":
+        hostName = hostPlrName.get("1.0", "end-1c").strip()
+        selectedProfile = mode.get()
+        config.set('Internal', 'hostDecoyName', hostName)
+    else:
+        clientName = hostPlrName.get("1.0", "end-1c").strip()
+        selectedProfile = mode.get()
+        config.set('Internal', 'clientDecoyName', clientName)
+    
+    config.set('Internal', 'sharedProfile', selectedProfile)
 
-    with open ("internal.json", "w") as jsonf:
-        json.dump(data, jsonf, indent=4)
-
-    game_path = r'C:\Games\Car Mechanic Simulator 2021\Car Mechanic Simulator 2021.exe'
-    subprocess.Popen([game_path])
+    with open("config.ini", 'w') as configfile:
+        config.write(configfile)
 
 def start_server():
-    initialize()
+    initialize("Server")
     root.destroy()
     import pyserver
     sys.exit()
 
 def start_client():
-    initialize()
+    initialize("Client")
     root.destroy()
     import pyclient
     sys.exit()
 
 root = tk.Tk()
 root.title("CMSOnline")
-root.geometry("350x150")
+root.geometry("345x135")
 
-# Buttons
 server_btn = tk.Button(root, text="Start Server", command=start_server)
 server_btn.grid(row=2, column=0, columnspan=2, pady=5)
 
 client_btn = tk.Button(root, text="Start Client", command=start_client)
 client_btn.grid(row=3, column=0, columnspan=2, pady=5)
 
-tk.Label(root, text="Host Name:").grid(row=0, column=0, padx=5, pady=5, sticky="w")
+tk.Label(root, text="Username:").grid(row=0, column=0, padx=5, pady=5, sticky="w")
 hostPlrName = tk.Text(root, height=1, width=30)
 hostPlrName.grid(row=0, column=1, padx=5, pady=5)
 
-tk.Label(root, text="Client Name:").grid(row=1, column=0, padx=5, pady=5, sticky="w")
-clientPlrName = tk.Text(root, height=1, width=30)
-clientPlrName.grid(row=1, column=1, padx=5, pady=5)
-
-tk.Label(root, text="Select").grid(row=2, column=0, padx=5, pady=0, sticky="w")
-tk.Label(root, text="Profile").grid(row=3, column=0, padx=5, pady=0, sticky="w")
+tk.Label(root, text="Select Profile").grid(row=4, column=0, padx=5, pady=0, sticky="w")
 
 mode = tk.StringVar(value="profile0.cms21b")
 
 radio1 = tk.Radiobutton(root, text="0", variable=mode, value="profile0.cms21b")
-radio1.grid(row=2, column=0, padx=2, pady=2, sticky="e")
+radio1.place(x=85, y=102)  
 
 radio2 = tk.Radiobutton(root, text="1", variable=mode, value="profile1.cms21b")
-radio2.grid(row=3, column=0, padx=2, pady=2, sticky="e")
+radio2.place(x=135, y=102)  
 
-radio3 = tk.Radiobutton(root, text="2", variable=mode, value="profile2.cms21b")
-radio3.grid(row=2, column=1, padx=0, pady=0, sticky="w")
+radio3= tk.Radiobutton(root, text="2", variable=mode, value="profile2.cms21b")
+radio3.place(x=185, y=102)  
 
 radio4 = tk.Radiobutton(root, text="3", variable=mode, value="profile3.cms21b")
-radio4.grid(row=3, column=1, padx=0, pady=0, sticky="w")
-
+radio4.place(x=235, y=102)  
 
 root.mainloop()
