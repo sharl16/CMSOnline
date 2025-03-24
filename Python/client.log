@@ -5,3 +5,16 @@
 2025-03-24 17:29:58,892 - __main__ - DEBUG - Writing shared save to: profile1.cms21b
 2025-03-24 17:29:58,893 - __main__ - INFO - Successfully written save data.
 2025-03-24 17:29:58,893 - __main__ - INFO - [36mIt is now safe to launch the game.[0m
+2025-03-24 19:00:36,468 - __main__ - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-24 19:00:36,471 - __main__ - INFO - Server address: [36m192.168.1.6[0m
+2025-03-24 19:00:36,471 - __main__ - INFO - Server port: [36m9000[0m
+2025-03-24 19:06:09,517 - __main__ - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-24 19:06:09,520 - __main__ - INFO - Server address: [36m192.168.1.6[0m
+2025-03-24 19:06:09,521 - __main__ - INFO - Server port: [36m9000[0m
+2025-03-24 19:15:12,719 - __main__ - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-24 19:15:12,725 - __main__ - INFO - Server address: [36m192.168.1.6[0m
+2025-03-24 19:15:12,725 - __main__ - INFO - Server port: [36m9000[0m
+2025-03-24 19:15:20,769 - __main__ - INFO - [93mDetected Win32 platform[0m
+2025-03-24 19:15:20,769 - __main__ - DEBUG - Writing shared save to: profile1.cms21b
+2025-03-24 19:15:20,770 - __main__ - INFO - Successfully written save data.
+2025-03-24 19:15:20,770 - __main__ - INFO - [36mIt is now safe to launch the game.[0m
