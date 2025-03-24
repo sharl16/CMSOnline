@@ -26,7 +26,7 @@ logging.basicConfig(
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
     handlers=[
         logging.StreamHandler(),
-        logging.FileHandler('server.log')
+        logging.FileHandler('client.log')
     ]
 )
 
@@ -141,28 +141,33 @@ def get_linux_game_path():
 def write_shared_save(data):
     name = config['Internal'].get('sharedprofile')
     if sys.platform.startswith("linux"):
+        logger.info(f"{Fore.LIGHTYELLOW_EX}Detected Linux platform{Style.RESET_ALL}")
         save_path = get_linux_game_path()
         if not save_path:
             logger.warning(f"{Fore.YELLOW}CMS21 Folder not found.{Style.RESET_ALL}")
         client_save_path = os.path.join(save_path, name)
     else:
+        logger.info(f"{Fore.LIGHTYELLOW_EX}Detected Win32 platform{Style.RESET_ALL}")
         app_data_path = os.getenv('APPDATA')
         save_path = os.path.join(app_data_path.replace('Roaming', 'LocalLow'), r'Red Dot Games', r'Car Mechanic Simulator 2021', r'Save')
         client_save_path = os.path.join(save_path, name)
 
-    logging.debug(f"Writing shared save to: {name}")
+    logger.debug(f"Writing shared save to: {name}")
     try:
         with open(client_save_path, 'wb') as file:
             file.write(data)
     except Exception as e:
-        logging.error(f"{Fore.RED}Could not write shared save: {e}{Style.RESET_ALL}")
-        logging.info("Successfully written save data.")
-        logging.info(f"{Fore.CYAN}It is now safe to launch the game.{Style.RESET_ALL}")
+        logger.error(f"{Fore.RED}Could not write shared save: {e}{Style.RESET_ALL}")
+
+    logger.info("Successfully written save data.")
+
     try:
         game_path = r'C:\Games\Car Mechanic Simulator 2021\Car Mechanic Simulator 2021.exe'
         # subprocess.Popen([game_path])
     except Exception:
-        return
+        logger.error(f"{Fore.YELLOW}Could not launch CMS21 automatically.{Style.RESET_ALL}")
+
+    logger.info(f"{Fore.CYAN}It is now safe to launch the game.{Style.RESET_ALL}")
 
 
 def handle_server():

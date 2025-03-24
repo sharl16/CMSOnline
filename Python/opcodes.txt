@@ -3,7 +3,7 @@
 0002: Host Position Moved
 0003: Client Position Moved
 0004: Set Host Position To
-0005: Set Client Position To (H)
-0006: CMSOnline.dll is ready to receive input. (Unity)
+0005: Set Client Position To 
+0006: CMSOnline.dll is ready to receive input. 
 0007: Send shared save at server start.  
-0008: Set Shared Save name as: (Server Sends, Client receives)
+0008: Set Shared Save name as: 

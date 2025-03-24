@@ -1,0 +1,7 @@
+2025-03-24 17:29:51,720 - __main__ - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-03-24 17:29:51,722 - __main__ - INFO - Server address: [36m192.168.1.6[0m
+2025-03-24 17:29:51,722 - __main__ - INFO - Server port: [36m9000[0m
+2025-03-24 17:29:58,892 - __main__ - INFO - [93mDetected Win32 platform[0m
+2025-03-24 17:29:58,892 - __main__ - DEBUG - Writing shared save to: profile1.cms21b
+2025-03-24 17:29:58,893 - __main__ - INFO - Successfully written save data.
+2025-03-24 17:29:58,893 - __main__ - INFO - [36mIt is now safe to launch the game.[0m
