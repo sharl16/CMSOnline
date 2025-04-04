@@ -22,6 +22,7 @@ using JetBrains.Annotations;
 using System.Linq;
 using MelonLoader;
 using static System.Net.Mime.MediaTypeNames;
+using Unity.Baselib;
 
 namespace CMSOnline
 {
@@ -35,7 +36,7 @@ namespace CMSOnline
             if (sceneName == "Menu")
             {
                 MelonLogger.Msg("[VERBOSE] Is in Menu scene.");
-                BuildMenuUI();
+                MelonCoroutines.Start(BuildMenuUI());
             }
             if (sceneName == "garage")
             {
@@ -63,18 +64,31 @@ namespace CMSOnline
 
         // UI 
 
-        public GameObject PlayButtonSP;
-
-        public void BuildMenuUI()
+        public IEnumerator BuildMenuUI()
         {
-            PlayButtonSP = GameObject.Find("MainMenuButton");
-            if (PlayButtonSP)
+            yield return new WaitForSeconds(3f);
+
+            // Find original Play Button
+            GameObject PlayButton = GameObject.Find("MainMenuButton");
+            if (PlayButton == null)
             {
-                MelonLogger.Msg("[VERBOSE] Found Play Button");
-                GameObject PlayButtonText = PlayButtonSP.transform.Find("Text").gameObject;
-                UnityEngine.UI.Text playTextSP = PlayButtonText.GetComponent<UnityEngine.UI.Text>();
-                playTextSP.text = "Play (SP)";
+                MelonLogger.Msg("MainMenuButton not found");
+                yield break;
             }
+            // Modify PlayButtonSP text
+            UnityEngine.UI.Text playTextSP = PlayButton.GetComponentInChildren<UnityEngine.UI.Text>();
+            playTextSP.text = "Play (SP)";
+            // Duplicate original button
+            GameObject PlayButtonMP = UnityEngine.Object.Instantiate(PlayButton);
+            PlayButtonMP.name = "PlayButtonMP";
+            // Set duplicate text
+            UnityEngine.UI.Text playTextMP = PlayButtonMP.GetComponentInChildren<UnityEngine.UI.Text>();
+            playTextMP.text = "Play (MP)";
+            // Move duplicate text to MainButtons
+            GameObject MainButtons = GameObject.Find("MainButtons");
+            PlayButtonMP.transform.SetParent(MainButtons.transform);
+            PlayButtonMP.transform.position = new Vector3(746.9955f, 644.4f, 0f);
+            PlayButtonMP.transform.localScale = new Vector3(1f, 1f, 1f);
         }
 
         // UDPSocket
