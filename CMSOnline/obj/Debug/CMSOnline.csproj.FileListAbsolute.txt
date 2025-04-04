@@ -1,7 +1,5 @@
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\CMSOnline.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\CMSOnline.pdb
-C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\MelonLoader.dll
-C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\UnityEngine.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\0Harmony.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\MonoMod.Utils.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\MonoMod.RuntimeDetour.dll
@@ -21,14 +19,11 @@ C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\Mono.Cecil.Pdb.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\Mono.Cecil.Rocks.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\AsmResolver.PE.File.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\Il2CppInterop.HarmonySupport.dll
-C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\UnhollowerBaseLib.dll
-C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\Il2Cppmscorlib.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\UnityEngine.AIModule.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\UnityEngine.AndroidJNIModule.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\UnityEngine.AnimationModule.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\UnityEngine.AssetBundleModule.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\UnityEngine.AudioModule.dll
-C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\UnityEngine.CoreModule.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\UnityEngine.DirectorModule.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\UnityEngine.GridModule.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\UnityEngine.ImageConversionModule.dll
@@ -38,7 +33,6 @@ C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\UnityEngine.InputMo
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\UnityEngine.JSONSerializeModule.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\UnityEngine.ParticleSystemModule.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\UnityEngine.Physics2DModule.dll
-C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\UnityEngine.PhysicsModule.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\UnityEngine.ScreenCaptureModule.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\UnityEngine.SharedInternalsModule.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\UnityEngine.SpriteShapeModule.dll
@@ -107,4 +101,3 @@ C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\obj\Debug\CMSOnline.csproj.Co
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\obj\Debug\CMSOnline.csproj.Up2Date
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\obj\Debug\CMSOnline.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\obj\Debug\CMSOnline.pdb
-C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\UnhollowerRuntimeLib.dll
