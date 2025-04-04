@@ -1,12 +1,16 @@
 # CMS Online
 
-### A MelonMod that implements basic multiplayer functionality in CMS21.
+A MelonMod that adds multiplayer functionalty to Car Mechanic Simulator 2021.
 
-This project implements basic multiplayer functionality for Car Mechanic Simulator 2021 using Python3 for the networking backend, and Unity as a frontend.
+It works by setting up communication between Unity and a Python script over UDP. 
+The Python script handles the networking backend.
 
-#### Currently Implemented:
-- Networking backend (Python)
-- Python / Unity communication *
-- Integration with MelonLoader
+Python server communicates with the client using a local network and a Tailnet to avoid the hassle
+of setting up a safe NAT and proper Firewalls, eliminating the possibility of someone breaking into 
+YOUR computer because of my totally safe code 👌
 
-##### *Two-way communication between Python 3 and Unity (C#) - Y. T. Elashry 
+(https://tailscale.com/)
+
+Two-way communication between Python 3 and Unity (C#) - Y. T. Elashry
+
+(https://github.com/Siliconifier/Python-Unity-Socket-Communication)
