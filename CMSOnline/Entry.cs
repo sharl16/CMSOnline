@@ -30,6 +30,8 @@ namespace CMSOnline
 {
     public class Entry : MelonMod
     {
+        public static Entry Instance { get; private set; } = new Entry();
+        private Entry() { }
         // MelonLoader
 
         bool isInitialized = false;
@@ -38,11 +40,11 @@ namespace CMSOnline
             if (sceneName == "garage")
             {
                 MelonLogger.Msg("Reached 'garage', Enabling UDP");
-                InitializeUDP();
-                LocatePlayerObject();
-                GeneratePlayerGameObject();
+                UDPSocket.Instance.InitializeUDP();
+                PlayerGameObjectHandler.Instance.LocatePlayerObject();
+                PlayerGameObjectHandler.Instance.GeneratePlayerGameObject();
                 isInitialized = true;
-                SendData("0006"); 
+                UDPSocket.Instance.SendData("0006");
             }
         }
 
@@ -50,16 +52,20 @@ namespace CMSOnline
         {
             if (isInitialized)
             {
-                UpdatePlayerPosition();
+                PlayerGameObjectHandler.Instance.UpdatePlayerPosition();
             }
         }
 
         public override void OnApplicationQuit()
         {
-            OnDisable();
+            UDPSocket.Instance.OnDisable();
         }
+     }
 
-
+    public class UDPSocket
+    {
+        public static UDPSocket Instance { get; private set; } = new UDPSocket();
+        private UDPSocket() { }
         // UDPSocket
 
         public bool isTxStarted = false;
@@ -72,9 +78,6 @@ namespace CMSOnline
         UdpClient client;
         IPEndPoint remoteEndPoint;
         Thread receiveThread; // Receiving Thread
-
-        // CMS Online
-        Vector3 playerPosition;
 
         public void SendData(string message) // Use to send data to Python
         {
@@ -89,7 +92,7 @@ namespace CMSOnline
             }
         }
 
-        void InitializeUDP() // Originally "Awake()"
+        public void InitializeUDP() // Originally "Awake()"
         {
             // Create remote endpoint (to Matlab) 
             remoteEndPoint = new IPEndPoint(IPAddress.Parse(IP), txPort);
@@ -108,7 +111,7 @@ namespace CMSOnline
         }
 
         // Receive data, update packets received
-        private void ReceiveData()
+        void ReceiveData()
         {
             while (true)
             {
@@ -127,20 +130,16 @@ namespace CMSOnline
             }
         }
 
-        float ConvertStringToFloat(string str)
+        //Prevent crashes - close clients and threads properly!
+        public void OnDisable()
         {
-            if (float.TryParse(str, out float result))
-            {
-                return result;
-            }
-            else
-            {
-                MelonLogger.Msg("Failed to convert string to float.");
-                return 0f;
-            }
+            if (receiveThread != null)
+                receiveThread.Abort();
+
+            client.Close();
         }
 
-        private void ProcessInput(string input)
+        public void ProcessInput(string input)
         {
             if (!isTxStarted) // First data arrived so tx started
             {
@@ -156,35 +155,35 @@ namespace CMSOnline
 
             if (decodedOpCode == "0004")   // OP 0004: Set new host's DecoyPlayerObject on client-side position.
             {
-                if (sessionType == "Server")
+                if (Misc.Instance.sessionType == "Server")
                 {
                     MelonLogger.Msg($"OP: {decodedOpCode} is executable on client-side only!");
                     return;
                 }
-                HandlePositionChange(input);
+                PlayerGameObjectHandler.Instance.HandlePositionChange(input);
                 return;
             }
 
             if (decodedOpCode == "0005")// OP 0005: Set new host's DecoyPlayerObject on server-side position.
             {
-                if (sessionType == "Client")
+                if (Misc.Instance.sessionType == "Client")
                 {
                     MelonLogger.Msg($"OP: {decodedOpCode} is executable on server-side only!");
                     return;
                 }
-                HandlePositionChange(input);
+                PlayerGameObjectHandler.Instance.HandlePositionChange(input);
                 return;
             }
 
             if (input == "0000") // Server
             {
-                HandleSessionTypeChange(input);
+                Misc.Instance.HandleSessionTypeChange(input);
                 return;
             }
 
             if (input == "0001") // Client
             {
-                HandleSessionTypeChange(input);
+                Misc.Instance.HandleSessionTypeChange(input);
                 return;
             }
 
@@ -192,72 +191,32 @@ namespace CMSOnline
 
             // ==========================================
         }
-
-        //Prevent crashes - close clients and threads properly!
-        void OnDisable()
-        {
-            if (receiveThread != null)
-                receiveThread.Abort();
-
-            client.Close();
         }
 
-        // Additional Logic for CMS Online.
+    public class PlayerGameObjectHandler
+    {
+        public static PlayerGameObjectHandler Instance { get; private set; } = new PlayerGameObjectHandler();
+        private PlayerGameObjectHandler() { }
+        // CMS Online
+        Vector3 playerPosition;
 
-        // Harmony Patches
-
-        // Moving Car
-
-        [HarmonyPatch(typeof(CarLoaderPlaces))]
-        [HarmonyPatch("ChangeGroundPosition", new Type[] {typeof(CarLoader), typeof(int), typeof(CarPlace)})]
-        public class PatchChangeGroundPosition // The method where it moves car n from point A to point B
+        float ConvertStringToFloat(string str)
         {
-            public static void Postfix(ref CarLoader carLoader,ref int From, CarPlace carPlace)
+            if (float.TryParse(str, out float result))
             {
-                MelonLogger.Msg($"Called ChangeGroundPosition with carLoader: {carLoader.carToLoad} from int: {From} to {carPlace}");
+                return result;
+            }
+            else
+            {
+                MelonLogger.Msg("Failed to convert string to float.");
+                return 0f;
             }
         }
-
-        // Loading Car
-
-        [HarmonyPatch(typeof(CarLoader))]
-        [HarmonyPatch("LoadCar", new Type[] { typeof(string)})]
-
-        public class PatchLoadCar
-        {
-            public static void Postfix(ref string name)
-            {
-                MelonLogger.Msg($"LoadCar() called and patched. Loaded car: {name}");
-            }
-        }
-
-
-        // Independent Patches
 
         GameObject DecoyPlayerObject;
         Rigidbody dpRigidBody;
 
-        public string sessionType = "Not Set";
-
-        void HandleSessionTypeChange(string input)
-        {
-            if (sessionType != "Not Set")
-            {
-                MelonLogger.Msg($"sessionType is already set to {sessionType}. Cannot set Session to {input}.");
-                SendData($"Failed to set sessionType: sessionType is already set to {sessionType}. Cannot set Session to {input}.");
-                return;
-            }
-            if (input == "0000")
-            {sessionType = "Server";}
-            else
-            {sessionType = "Client";}
-
-            MelonLogger.Msg($"Set sessionType to {sessionType}, session acting as {sessionType}");
-            DecoyPlayerObject.name = "DecoyClientPlayerObject";
-            SendData($"Sucessfully set sessionType to {sessionType}");
-        }
-
-        void HandlePositionChange(string input)
+        public void HandlePositionChange(string input)
         {
             MelonLogger.Msg($"Raw Position: {input}");
             string formattedPosition = input.Substring(5);
@@ -278,7 +237,7 @@ namespace CMSOnline
             MelonLogger.Msg("No significant movement, ignoring position change.");
         }
 
-        void GeneratePlayerGameObject()
+        public void GeneratePlayerGameObject()
         {
             DecoyPlayerObject = GameObject.CreatePrimitive(PrimitiveType.Capsule);
             // RigidBody
@@ -298,9 +257,10 @@ namespace CMSOnline
             {
                 collider.enabled = false;
             }
+            DecoyPlayerObject.name = "DecoyPlayerObject";
         }
 
-        void LocatePlayerObject()
+        public void LocatePlayerObject()
         {
             try
             {
@@ -312,22 +272,75 @@ namespace CMSOnline
             }
         }
 
-        void UpdatePlayerPosition()
+        public void UpdatePlayerPosition()
         {
             if (Vector3.Distance(playerPosition, Camera.main.transform.position) > 0.01f)
             {
                 playerPosition = Camera.main.transform.position;
-                if (sessionType == "Server")
+                if (Misc.Instance.sessionType == "Server")
                 {
                     MelonLogger.Msg($"New Host Position (Vector3): {playerPosition.ToString()}");
-                    SendData($"0002:{playerPosition.ToString()}");
+                    UDPSocket.Instance.SendData($"0002:{playerPosition.ToString()}");
                 }
-                if (sessionType == "Client")
+                if (Misc.Instance.sessionType == "Client")
                 {
                     MelonLogger.Msg($"New Client Position (Vector3): {playerPosition.ToString()}");
-                    SendData($"0003:{playerPosition.ToString()}");
+                    UDPSocket.Instance.SendData($"0003:{playerPosition.ToString()}");
                 }
             }
         }
     }
+
+    public class Misc
+    {
+        public static Misc Instance { get; private set; } = new Misc();
+        private Misc() { }
+
+        public string sessionType = "Not Set";
+
+        public void HandleSessionTypeChange(string input)
+        {
+            if (sessionType != "Not Set")
+            {
+                MelonLogger.Msg($"sessionType is already set to {sessionType}. Cannot set Session to {input}.");
+                UDPSocket.Instance.SendData($"Failed to set sessionType: sessionType is already set to {sessionType}. Cannot set Session to {input}.");
+                return;
+            }
+            if (input == "0000")
+            { sessionType = "Server"; }
+            else
+            { sessionType = "Client"; }
+
+            MelonLogger.Msg($"Set sessionType to {sessionType}, session acting as {sessionType}");
+            UDPSocket.Instance.SendData($"Sucessfully set sessionType to {sessionType}");
+        }
+    }
+
+    public class HarmonyAssets
+    {
+        // Moving Car
+
+        [HarmonyPatch(typeof(CarLoaderPlaces))]
+        [HarmonyPatch("ChangeGroundPosition", new Type[] { typeof(CarLoader), typeof(int), typeof(CarPlace) })]
+        public class PatchChangeGroundPosition // The method where it moves car n from point A to point B
+        {
+            public static void Postfix(ref CarLoader carLoader, ref int From, CarPlace carPlace)
+            {
+                MelonLogger.Msg($"Called ChangeGroundPosition with carLoader: {carLoader.carToLoad} from int: {From} to {carPlace}");
+            }
+        }
+
+        // Loading Car
+
+        [HarmonyPatch(typeof(CarLoader))]
+        [HarmonyPatch("LoadCar", new Type[] { typeof(string) })]
+
+        public class PatchLoadCar
+        {
+            public static void Postfix(ref string name)
+            {
+                MelonLogger.Msg($"LoadCar() called and patched. Loaded car: {name}");
+            }
+        }
+    }  
 }
