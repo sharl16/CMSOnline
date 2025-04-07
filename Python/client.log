@@ -21,3 +21,1370 @@
 2025-04-03 15:18:21,291 - __main__ - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
 2025-04-03 15:18:21,292 - __main__ - INFO - Server address: [36m192.168.1.6[0m
 2025-04-03 15:18:21,292 - __main__ - INFO - Server port: [36m9000[0m
+2025-04-05 12:12:00,877 - __main__ - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-04-05 12:12:00,879 - __main__ - INFO - Server address: [36m192.168.1.6[0m
+2025-04-05 12:12:00,879 - __main__ - INFO - Server port: [36m9000[0m
+2025-04-07 17:17:48,865 - __main__ - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-04-07 17:17:48,867 - __main__ - INFO - Server address: [36m192.168.1.6[0m
+2025-04-07 17:17:48,867 - __main__ - INFO - Server port: [36m9000[0m
+2025-04-07 17:18:21,612 - __main__ - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-04-07 17:18:21,614 - __main__ - INFO - Server address: [36m0.0.0.0[0m
+2025-04-07 17:18:21,614 - __main__ - INFO - Server port: [36m9000[0m
+2025-04-07 17:19:24,840 - __main__ - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-04-07 17:19:24,842 - __main__ - INFO - Server address: [36m127.0.0.1[0m
+2025-04-07 17:19:24,842 - __main__ - INFO - Server port: [36m9000[0m
+2025-04-07 17:19:33,314 - __main__ - INFO - [93mDetected Win32 platform[0m
+2025-04-07 17:19:33,316 - __main__ - DEBUG - Writing shared save to: profile0.cms21b
+2025-04-07 17:19:33,317 - __main__ - INFO - Successfully written save data.
+2025-04-07 17:19:33,318 - __main__ - INFO - [36mIt is now safe to launch the game.[0m
+2025-04-07 17:20:22,118 - __main__ - DEBUG - Decoded opcode: 0006
+2025-04-07 17:20:22,129 - __main__ - DEBUG - Decoded opcode: Suce
+2025-04-07 17:20:22,495 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:22,495 - __main__ - INFO - Set Client Position: (17.2, 1.5, 17.3)
+2025-04-07 17:20:28,758 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:28,758 - __main__ - INFO - Set Client Position: (4.6, 1.6, 8.2)
+2025-04-07 17:20:28,809 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:28,810 - __main__ - INFO - Set Client Position: (4.6, 1.5, 8.2)
+2025-04-07 17:20:32,169 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,205 - __main__ - INFO - Set Client Position: (4.6, 1.5, 8.2)
+2025-04-07 17:20:32,220 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,221 - __main__ - INFO - Set Client Position: (4.6, 1.5, 8.3)
+2025-04-07 17:20:32,277 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,278 - __main__ - INFO - Set Client Position: (4.5, 1.5, 8.5)
+2025-04-07 17:20:32,331 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,333 - __main__ - INFO - Set Client Position: (4.5, 1.5, 8.5)
+2025-04-07 17:20:32,345 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,346 - __main__ - INFO - Set Client Position: (4.5, 1.5, 8.7)
+2025-04-07 17:20:32,396 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,397 - __main__ - INFO - Set Client Position: (4.4, 1.5, 8.9)
+2025-04-07 17:20:32,430 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,469 - __main__ - INFO - Set Client Position: (4.4, 1.5, 9.1)
+2025-04-07 17:20:32,482 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,483 - __main__ - INFO - Set Client Position: (4.3, 1.5, 9.4)
+2025-04-07 17:20:32,516 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,517 - __main__ - INFO - Set Client Position: (4.3, 1.5, 9.5)
+2025-04-07 17:20:32,560 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,581 - __main__ - INFO - Set Client Position: (4.2, 1.5, 9.7)
+2025-04-07 17:20:32,593 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,594 - __main__ - INFO - Set Client Position: (4.2, 1.5, 9.9)
+2025-04-07 17:20:32,641 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,643 - __main__ - INFO - Set Client Position: (4.1, 1.5, 10.1)
+2025-04-07 17:20:32,666 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,688 - __main__ - INFO - Set Client Position: (4.1, 1.5, 10.3)
+2025-04-07 17:20:32,703 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,704 - __main__ - INFO - Set Client Position: (4.1, 1.5, 10.4)
+2025-04-07 17:20:32,749 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,789 - __main__ - INFO - Set Client Position: (4.0, 1.5, 10.6)
+2025-04-07 17:20:32,801 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,802 - __main__ - INFO - Set Client Position: (4.0, 1.5, 10.9)
+2025-04-07 17:20:32,825 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,845 - __main__ - INFO - Set Client Position: (4.0, 1.5, 11.0)
+2025-04-07 17:20:32,857 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,857 - __main__ - INFO - Set Client Position: (4.0, 1.5, 11.1)
+2025-04-07 17:20:32,879 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,880 - __main__ - INFO - Set Client Position: (4.0, 1.5, 11.1)
+2025-04-07 17:20:32,902 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,917 - __main__ - INFO - Set Client Position: (4.0, 1.5, 11.2)
+2025-04-07 17:20:32,931 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,932 - __main__ - INFO - Set Client Position: (4.0, 1.5, 11.2)
+2025-04-07 17:20:32,974 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:32,975 - __main__ - INFO - Set Client Position: (4.0, 1.5, 11.3)
+2025-04-07 17:20:32,997 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,014 - __main__ - INFO - Set Client Position: (4.0, 1.5, 11.4)
+2025-04-07 17:20:33,027 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,027 - __main__ - INFO - Set Client Position: (4.0, 1.5, 11.5)
+2025-04-07 17:20:33,049 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,050 - __main__ - INFO - Set Client Position: (3.9, 1.5, 11.5)
+2025-04-07 17:20:33,079 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,080 - __main__ - INFO - Set Client Position: (3.9, 1.5, 11.6)
+2025-04-07 17:20:33,103 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,119 - __main__ - INFO - Set Client Position: (3.9, 1.5, 11.7)
+2025-04-07 17:20:33,132 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,133 - __main__ - INFO - Set Client Position: (3.9, 1.5, 11.8)
+2025-04-07 17:20:33,174 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,177 - __main__ - INFO - Set Client Position: (3.9, 1.5, 12.0)
+2025-04-07 17:20:33,234 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,235 - __main__ - INFO - Set Client Position: (3.8, 1.5, 12.4)
+2025-04-07 17:20:33,258 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,282 - __main__ - INFO - Set Client Position: (3.7, 1.5, 12.5)
+2025-04-07 17:20:33,295 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,296 - __main__ - INFO - Set Client Position: (3.8, 1.5, 12.6)
+2025-04-07 17:20:33,317 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,338 - __main__ - INFO - Set Client Position: (3.8, 1.5, 12.8)
+2025-04-07 17:20:33,352 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,352 - __main__ - INFO - Set Client Position: (3.8, 1.5, 12.9)
+2025-04-07 17:20:33,401 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,401 - __main__ - INFO - Set Client Position: (3.9, 1.5, 13.1)
+2025-04-07 17:20:33,423 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,434 - __main__ - INFO - Set Client Position: (4.0, 1.5, 13.2)
+2025-04-07 17:20:33,448 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,449 - __main__ - INFO - Set Client Position: (4.1, 1.5, 13.3)
+2025-04-07 17:20:33,471 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,472 - __main__ - INFO - Set Client Position: (4.2, 1.5, 13.4)
+2025-04-07 17:20:33,494 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,495 - __main__ - INFO - Set Client Position: (4.3, 1.5, 13.5)
+2025-04-07 17:20:33,549 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,552 - __main__ - INFO - Set Client Position: (4.5, 1.5, 13.6)
+2025-04-07 17:20:33,607 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,607 - __main__ - INFO - Set Client Position: (4.8, 1.5, 13.7)
+2025-04-07 17:20:33,639 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,662 - __main__ - INFO - Set Client Position: (4.9, 1.5, 13.8)
+2025-04-07 17:20:33,674 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,675 - __main__ - INFO - Set Client Position: (5.0, 1.5, 13.8)
+2025-04-07 17:20:33,696 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,698 - __main__ - INFO - Set Client Position: (5.2, 1.5, 13.8)
+2025-04-07 17:20:33,730 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,756 - __main__ - INFO - Set Client Position: (5.3, 1.5, 13.9)
+2025-04-07 17:20:33,768 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,769 - __main__ - INFO - Set Client Position: (5.4, 1.5, 13.9)
+2025-04-07 17:20:33,790 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,791 - __main__ - INFO - Set Client Position: (5.5, 1.5, 13.9)
+2025-04-07 17:20:33,823 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,871 - __main__ - INFO - Set Client Position: (5.6, 1.5, 13.9)
+2025-04-07 17:20:33,885 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,886 - __main__ - INFO - Set Client Position: (5.7, 1.5, 13.9)
+2025-04-07 17:20:33,919 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:20:33,972 - __main__ - INFO - Set Client Position: (5.7, 1.5, 13.9)
+2025-04-07 17:22:10,044 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,072 - __main__ - INFO - Set Client Position: (5.7, 1.5, 13.9)
+2025-04-07 17:22:10,086 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,087 - __main__ - INFO - Set Client Position: (5.6, 1.5, 13.9)
+2025-04-07 17:22:10,110 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,123 - __main__ - INFO - Set Client Position: (5.6, 1.5, 13.9)
+2025-04-07 17:22:10,137 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,138 - __main__ - INFO - Set Client Position: (5.5, 1.5, 13.8)
+2025-04-07 17:22:10,150 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,150 - __main__ - INFO - Set Client Position: (5.5, 1.5, 13.8)
+2025-04-07 17:22:10,174 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,175 - __main__ - INFO - Set Client Position: (5.4, 1.5, 13.7)
+2025-04-07 17:22:10,202 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,203 - __main__ - INFO - Set Client Position: (5.3, 1.5, 13.7)
+2025-04-07 17:22:10,224 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,237 - __main__ - INFO - Set Client Position: (5.3, 1.5, 13.7)
+2025-04-07 17:22:10,249 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,249 - __main__ - INFO - Set Client Position: (5.2, 1.5, 13.7)
+2025-04-07 17:22:10,261 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,281 - __main__ - INFO - Set Client Position: (5.1, 1.5, 13.7)
+2025-04-07 17:22:10,296 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,297 - __main__ - INFO - Set Client Position: (5.0, 1.5, 13.7)
+2025-04-07 17:22:10,308 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,309 - __main__ - INFO - Set Client Position: (4.9, 1.5, 13.7)
+2025-04-07 17:22:10,342 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,343 - __main__ - INFO - Set Client Position: (4.8, 1.5, 13.7)
+2025-04-07 17:22:10,355 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,357 - __main__ - INFO - Set Client Position: (4.7, 1.5, 13.8)
+2025-04-07 17:22:10,401 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,403 - __main__ - INFO - Set Client Position: (4.6, 1.5, 13.8)
+2025-04-07 17:22:10,415 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,448 - __main__ - INFO - Set Client Position: (4.5, 1.5, 13.9)
+2025-04-07 17:22:10,462 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,462 - __main__ - INFO - Set Client Position: (4.4, 1.5, 14.0)
+2025-04-07 17:22:10,484 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,505 - __main__ - INFO - Set Client Position: (4.3, 1.5, 14.1)
+2025-04-07 17:22:10,556 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,556 - __main__ - INFO - Set Client Position: (4.2, 1.5, 14.3)
+2025-04-07 17:22:10,589 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,621 - __main__ - INFO - Set Client Position: (4.2, 1.5, 14.4)
+2025-04-07 17:22:10,633 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,634 - __main__ - INFO - Set Client Position: (4.2, 1.5, 14.6)
+2025-04-07 17:22:10,656 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,679 - __main__ - INFO - Set Client Position: (4.3, 1.5, 14.7)
+2025-04-07 17:22:10,692 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,694 - __main__ - INFO - Set Client Position: (4.3, 1.5, 14.8)
+2025-04-07 17:22:10,742 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,743 - __main__ - INFO - Set Client Position: (4.4, 1.5, 15.0)
+2025-04-07 17:22:10,765 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,766 - __main__ - INFO - Set Client Position: (4.5, 1.5, 15.0)
+2025-04-07 17:22:10,789 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,831 - __main__ - INFO - Set Client Position: (4.6, 1.5, 15.1)
+2025-04-07 17:22:10,843 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,844 - __main__ - INFO - Set Client Position: (4.8, 1.5, 15.2)
+2025-04-07 17:22:10,887 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,889 - __main__ - INFO - Set Client Position: (5.0, 1.5, 15.3)
+2025-04-07 17:22:10,903 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,904 - __main__ - INFO - Set Client Position: (5.1, 1.5, 15.3)
+2025-04-07 17:22:10,926 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,948 - __main__ - INFO - Set Client Position: (5.2, 1.5, 15.3)
+2025-04-07 17:22:10,960 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:10,971 - __main__ - INFO - Set Client Position: (5.3, 1.5, 15.4)
+2025-04-07 17:22:11,031 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,031 - __main__ - INFO - Set Client Position: (5.7, 1.5, 15.6)
+2025-04-07 17:22:11,055 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,099 - __main__ - INFO - Set Client Position: (5.8, 1.5, 15.7)
+2025-04-07 17:22:11,112 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,154 - __main__ - INFO - Set Client Position: (6.0, 1.5, 15.8)
+2025-04-07 17:22:11,168 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,169 - __main__ - INFO - Set Client Position: (6.3, 1.5, 15.8)
+2025-04-07 17:22:11,191 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,233 - __main__ - INFO - Set Client Position: (6.4, 1.5, 15.8)
+2025-04-07 17:22:11,246 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,247 - __main__ - INFO - Set Client Position: (6.7, 1.5, 15.7)
+2025-04-07 17:22:11,301 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,302 - __main__ - INFO - Set Client Position: (6.9, 1.5, 15.7)
+2025-04-07 17:22:11,336 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,353 - __main__ - INFO - Set Client Position: (7.1, 1.5, 15.7)
+2025-04-07 17:22:11,366 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,367 - __main__ - INFO - Set Client Position: (7.2, 1.5, 15.8)
+2025-04-07 17:22:11,390 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,392 - __main__ - INFO - Set Client Position: (7.3, 1.5, 15.8)
+2025-04-07 17:22:11,442 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,443 - __main__ - INFO - Set Client Position: (7.6, 1.5, 15.9)
+2025-04-07 17:22:11,475 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,496 - __main__ - INFO - Set Client Position: (7.7, 1.5, 15.9)
+2025-04-07 17:22:11,508 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,508 - __main__ - INFO - Set Client Position: (7.9, 1.5, 16.0)
+2025-04-07 17:22:11,531 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,553 - __main__ - INFO - Set Client Position: (8.0, 1.5, 16.0)
+2025-04-07 17:22:11,566 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,567 - __main__ - INFO - Set Client Position: (8.2, 1.5, 16.0)
+2025-04-07 17:22:11,596 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,597 - __main__ - INFO - Set Client Position: (8.3, 1.5, 16.0)
+2025-04-07 17:22:11,653 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,654 - __main__ - INFO - Set Client Position: (8.6, 1.5, 16.0)
+2025-04-07 17:22:11,707 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,709 - __main__ - INFO - Set Client Position: (8.8, 1.5, 16.1)
+2025-04-07 17:22:11,723 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,771 - __main__ - INFO - Set Client Position: (8.9, 1.5, 16.2)
+2025-04-07 17:22:11,787 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,838 - __main__ - INFO - Set Client Position: (9.2, 1.5, 16.2)
+2025-04-07 17:22:11,855 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,855 - __main__ - INFO - Set Client Position: (9.4, 1.5, 16.2)
+2025-04-07 17:22:11,867 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,905 - __main__ - INFO - Set Client Position: (9.5, 1.5, 16.2)
+2025-04-07 17:22:11,920 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,920 - __main__ - INFO - Set Client Position: (9.8, 1.5, 16.1)
+2025-04-07 17:22:11,973 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:11,977 - __main__ - INFO - Set Client Position: (9.9, 1.5, 16.1)
+2025-04-07 17:22:12,037 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,038 - __main__ - INFO - Set Client Position: (10.2, 1.5, 15.8)
+2025-04-07 17:22:12,070 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,086 - __main__ - INFO - Set Client Position: (10.3, 1.5, 15.6)
+2025-04-07 17:22:12,098 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,112 - __main__ - INFO - Set Client Position: (10.4, 1.5, 15.5)
+2025-04-07 17:22:12,126 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,126 - __main__ - INFO - Set Client Position: (10.4, 1.5, 15.4)
+2025-04-07 17:22:12,148 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,164 - __main__ - INFO - Set Client Position: (10.5, 1.5, 15.3)
+2025-04-07 17:22:12,177 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,178 - __main__ - INFO - Set Client Position: (10.5, 1.5, 15.2)
+2025-04-07 17:22:12,189 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,215 - __main__ - INFO - Set Client Position: (10.6, 1.5, 15.1)
+2025-04-07 17:22:12,227 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,228 - __main__ - INFO - Set Client Position: (10.6, 1.5, 15.0)
+2025-04-07 17:22:12,249 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,268 - __main__ - INFO - Set Client Position: (10.7, 1.5, 14.8)
+2025-04-07 17:22:12,281 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,315 - __main__ - INFO - Set Client Position: (10.8, 1.5, 14.7)
+2025-04-07 17:22:12,327 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,372 - __main__ - INFO - Set Client Position: (10.9, 1.5, 14.5)
+2025-04-07 17:22:12,384 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,385 - __main__ - INFO - Set Client Position: (11.0, 1.5, 14.2)
+2025-04-07 17:22:12,437 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,439 - __main__ - INFO - Set Client Position: (11.1, 1.5, 14.0)
+2025-04-07 17:22:12,471 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,489 - __main__ - INFO - Set Client Position: (11.2, 1.5, 13.9)
+2025-04-07 17:22:12,501 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,502 - __main__ - INFO - Set Client Position: (11.3, 1.5, 13.8)
+2025-04-07 17:22:12,524 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,543 - __main__ - INFO - Set Client Position: (11.4, 1.5, 13.8)
+2025-04-07 17:22:12,555 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,556 - __main__ - INFO - Set Client Position: (11.5, 1.5, 13.7)
+2025-04-07 17:22:12,578 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,599 - __main__ - INFO - Set Client Position: (11.6, 1.5, 13.7)
+2025-04-07 17:22:12,612 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,612 - __main__ - INFO - Set Client Position: (11.7, 1.5, 13.6)
+2025-04-07 17:22:12,634 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,675 - __main__ - INFO - Set Client Position: (11.7, 1.5, 13.6)
+2025-04-07 17:22:12,687 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,688 - __main__ - INFO - Set Client Position: (11.8, 1.5, 13.5)
+2025-04-07 17:22:12,721 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,760 - __main__ - INFO - Set Client Position: (11.8, 1.5, 13.4)
+2025-04-07 17:22:12,773 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,773 - __main__ - INFO - Set Client Position: (11.9, 1.5, 13.2)
+2025-04-07 17:22:12,828 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,828 - __main__ - INFO - Set Client Position: (11.8, 1.5, 13.0)
+2025-04-07 17:22:12,862 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,897 - __main__ - INFO - Set Client Position: (11.8, 1.5, 12.9)
+2025-04-07 17:22:12,909 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,910 - __main__ - INFO - Set Client Position: (11.6, 1.5, 12.7)
+2025-04-07 17:22:12,953 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:12,955 - __main__ - INFO - Set Client Position: (11.6, 1.5, 12.6)
+2025-04-07 17:22:12,968 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,004 - __main__ - INFO - Set Client Position: (11.5, 1.5, 12.5)
+2025-04-07 17:22:13,019 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,020 - __main__ - INFO - Set Client Position: (11.3, 1.5, 12.4)
+2025-04-07 17:22:13,063 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,065 - __main__ - INFO - Set Client Position: (11.2, 1.5, 12.4)
+2025-04-07 17:22:13,077 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,110 - __main__ - INFO - Set Client Position: (11.0, 1.5, 12.4)
+2025-04-07 17:22:13,124 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,125 - __main__ - INFO - Set Client Position: (10.8, 1.5, 12.3)
+2025-04-07 17:22:13,147 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,165 - __main__ - INFO - Set Client Position: (10.7, 1.5, 12.3)
+2025-04-07 17:22:13,178 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,178 - __main__ - INFO - Set Client Position: (10.6, 1.5, 12.4)
+2025-04-07 17:22:13,190 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,212 - __main__ - INFO - Set Client Position: (10.5, 1.5, 12.4)
+2025-04-07 17:22:13,228 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,229 - __main__ - INFO - Set Client Position: (10.4, 1.5, 12.4)
+2025-04-07 17:22:13,249 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,263 - __main__ - INFO - Set Client Position: (10.3, 1.5, 12.5)
+2025-04-07 17:22:13,276 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,278 - __main__ - INFO - Set Client Position: (10.2, 1.5, 12.6)
+2025-04-07 17:22:13,341 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,341 - __main__ - INFO - Set Client Position: (10.0, 1.5, 12.8)
+2025-04-07 17:22:13,363 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,401 - __main__ - INFO - Set Client Position: (9.9, 1.5, 12.9)
+2025-04-07 17:22:13,414 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,415 - __main__ - INFO - Set Client Position: (9.8, 1.5, 13.1)
+2025-04-07 17:22:13,464 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,464 - __main__ - INFO - Set Client Position: (9.7, 1.5, 13.3)
+2025-04-07 17:22:13,514 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,514 - __main__ - INFO - Set Client Position: (9.6, 1.5, 13.5)
+2025-04-07 17:22:13,561 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,562 - __main__ - INFO - Set Client Position: (9.4, 1.5, 13.7)
+2025-04-07 17:22:13,584 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,620 - __main__ - INFO - Set Client Position: (9.4, 1.5, 13.8)
+2025-04-07 17:22:13,634 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,635 - __main__ - INFO - Set Client Position: (9.3, 1.5, 14.1)
+2025-04-07 17:22:13,658 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,678 - __main__ - INFO - Set Client Position: (9.2, 1.5, 14.2)
+2025-04-07 17:22:13,691 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,692 - __main__ - INFO - Set Client Position: (9.2, 1.5, 14.3)
+2025-04-07 17:22:13,703 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,704 - __main__ - INFO - Set Client Position: (9.1, 1.5, 14.4)
+2025-04-07 17:22:13,726 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,749 - __main__ - INFO - Set Client Position: (9.1, 1.5, 14.5)
+2025-04-07 17:22:13,762 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,763 - __main__ - INFO - Set Client Position: (9.0, 1.5, 14.6)
+2025-04-07 17:22:13,783 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,797 - __main__ - INFO - Set Client Position: (9.0, 1.5, 14.7)
+2025-04-07 17:22:13,811 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,812 - __main__ - INFO - Set Client Position: (8.9, 1.5, 14.8)
+2025-04-07 17:22:13,824 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,839 - __main__ - INFO - Set Client Position: (8.9, 1.5, 14.9)
+2025-04-07 17:22:13,853 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,854 - __main__ - INFO - Set Client Position: (8.9, 1.5, 15.1)
+2025-04-07 17:22:13,881 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,882 - __main__ - INFO - Set Client Position: (8.8, 1.5, 15.2)
+2025-04-07 17:22:13,946 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,947 - __main__ - INFO - Set Client Position: (8.7, 1.5, 15.4)
+2025-04-07 17:22:13,997 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:13,997 - __main__ - INFO - Set Client Position: (8.5, 1.5, 15.6)
+2025-04-07 17:22:14,019 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,054 - __main__ - INFO - Set Client Position: (8.4, 1.5, 15.7)
+2025-04-07 17:22:14,067 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,068 - __main__ - INFO - Set Client Position: (8.2, 1.5, 15.9)
+2025-04-07 17:22:14,090 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,091 - __main__ - INFO - Set Client Position: (8.1, 1.5, 15.9)
+2025-04-07 17:22:14,117 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,120 - __main__ - INFO - Set Client Position: (8.1, 1.5, 16.0)
+2025-04-07 17:22:14,179 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,180 - __main__ - INFO - Set Client Position: (7.8, 1.5, 16.2)
+2025-04-07 17:22:14,223 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,224 - __main__ - INFO - Set Client Position: (7.7, 1.5, 16.3)
+2025-04-07 17:22:14,236 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,263 - __main__ - INFO - Set Client Position: (7.6, 1.5, 16.3)
+2025-04-07 17:22:14,277 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,312 - __main__ - INFO - Set Client Position: (7.4, 1.5, 16.5)
+2025-04-07 17:22:14,325 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,326 - __main__ - INFO - Set Client Position: (7.2, 1.5, 16.6)
+2025-04-07 17:22:14,347 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,381 - __main__ - INFO - Set Client Position: (7.1, 1.5, 16.7)
+2025-04-07 17:22:14,394 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,394 - __main__ - INFO - Set Client Position: (7.0, 1.5, 16.9)
+2025-04-07 17:22:14,416 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,452 - __main__ - INFO - Set Client Position: (6.9, 1.5, 16.9)
+2025-04-07 17:22:14,465 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,498 - __main__ - INFO - Set Client Position: (6.8, 1.5, 17.1)
+2025-04-07 17:22:14,511 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,512 - __main__ - INFO - Set Client Position: (6.7, 1.5, 17.3)
+2025-04-07 17:22:14,559 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,559 - __main__ - INFO - Set Client Position: (6.5, 1.5, 17.5)
+2025-04-07 17:22:14,583 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,598 - __main__ - INFO - Set Client Position: (6.5, 1.5, 17.6)
+2025-04-07 17:22:14,611 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,611 - __main__ - INFO - Set Client Position: (6.4, 1.5, 17.6)
+2025-04-07 17:22:14,622 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,623 - __main__ - INFO - Set Client Position: (6.3, 1.5, 17.7)
+2025-04-07 17:22:14,645 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,664 - __main__ - INFO - Set Client Position: (6.2, 1.5, 17.8)
+2025-04-07 17:22:14,677 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,678 - __main__ - INFO - Set Client Position: (6.1, 1.5, 17.8)
+2025-04-07 17:22:14,721 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,721 - __main__ - INFO - Set Client Position: (6.0, 1.5, 18.0)
+2025-04-07 17:22:14,732 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,733 - __main__ - INFO - Set Client Position: (5.9, 1.5, 18.0)
+2025-04-07 17:22:14,755 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,778 - __main__ - INFO - Set Client Position: (5.8, 1.5, 18.1)
+2025-04-07 17:22:14,790 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,791 - __main__ - INFO - Set Client Position: (5.7, 1.5, 18.2)
+2025-04-07 17:22:14,808 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,808 - __main__ - INFO - Set Client Position: (5.6, 1.5, 18.2)
+2025-04-07 17:22:14,830 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,846 - __main__ - INFO - Set Client Position: (5.5, 1.5, 18.3)
+2025-04-07 17:22:14,858 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,859 - __main__ - INFO - Set Client Position: (5.5, 1.5, 18.4)
+2025-04-07 17:22:14,870 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,909 - __main__ - INFO - Set Client Position: (5.4, 1.5, 18.5)
+2025-04-07 17:22:14,922 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,923 - __main__ - INFO - Set Client Position: (5.3, 1.5, 18.6)
+2025-04-07 17:22:14,944 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,980 - __main__ - INFO - Set Client Position: (5.3, 1.5, 18.7)
+2025-04-07 17:22:14,992 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:14,993 - __main__ - INFO - Set Client Position: (5.2, 1.5, 18.8)
+2025-04-07 17:22:15,015 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:15,033 - __main__ - INFO - Set Client Position: (5.2, 1.5, 18.8)
+2025-04-07 17:22:15,046 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:15,047 - __main__ - INFO - Set Client Position: (5.2, 1.5, 18.8)
+2025-04-07 17:22:54,801 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:54,802 - __main__ - INFO - Set Client Position: (5.2, 1.5, 18.8)
+2025-04-07 17:22:54,824 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:54,825 - __main__ - INFO - Set Client Position: (5.2, 1.5, 18.8)
+2025-04-07 17:22:54,846 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:54,847 - __main__ - INFO - Set Client Position: (5.2, 1.5, 18.8)
+2025-04-07 17:22:54,888 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:54,890 - __main__ - INFO - Set Client Position: (5.1, 1.5, 18.9)
+2025-04-07 17:22:54,901 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:54,902 - __main__ - INFO - Set Client Position: (5.1, 1.5, 18.9)
+2025-04-07 17:22:54,924 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:54,935 - __main__ - INFO - Set Client Position: (5.0, 1.5, 18.9)
+2025-04-07 17:22:54,948 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:54,948 - __main__ - INFO - Set Client Position: (5.0, 1.5, 19.0)
+2025-04-07 17:22:54,970 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:54,984 - __main__ - INFO - Set Client Position: (4.9, 1.5, 19.0)
+2025-04-07 17:22:54,998 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:54,999 - __main__ - INFO - Set Client Position: (4.8, 1.5, 19.1)
+2025-04-07 17:22:55,010 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,030 - __main__ - INFO - Set Client Position: (4.7, 1.5, 19.1)
+2025-04-07 17:22:55,043 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,044 - __main__ - INFO - Set Client Position: (4.6, 1.5, 19.2)
+2025-04-07 17:22:55,055 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,057 - __main__ - INFO - Set Client Position: (4.5, 1.5, 19.3)
+2025-04-07 17:22:55,089 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,103 - __main__ - INFO - Set Client Position: (4.4, 1.5, 19.3)
+2025-04-07 17:22:55,116 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,117 - __main__ - INFO - Set Client Position: (4.3, 1.5, 19.4)
+2025-04-07 17:22:55,160 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,161 - __main__ - INFO - Set Client Position: (4.1, 1.5, 19.5)
+2025-04-07 17:22:55,181 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,182 - __main__ - INFO - Set Client Position: (4.0, 1.5, 19.6)
+2025-04-07 17:22:55,204 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,237 - __main__ - INFO - Set Client Position: (3.9, 1.5, 19.6)
+2025-04-07 17:22:55,250 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,253 - __main__ - INFO - Set Client Position: (3.7, 1.5, 19.8)
+2025-04-07 17:22:55,280 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,298 - __main__ - INFO - Set Client Position: (3.6, 1.5, 19.9)
+2025-04-07 17:22:55,339 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,341 - __main__ - INFO - Set Client Position: (3.5, 1.5, 19.9)
+2025-04-07 17:22:55,354 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,355 - __main__ - INFO - Set Client Position: (3.3, 1.5, 20.1)
+2025-04-07 17:22:55,376 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,393 - __main__ - INFO - Set Client Position: (3.2, 1.5, 20.1)
+2025-04-07 17:22:55,407 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,409 - __main__ - INFO - Set Client Position: (3.1, 1.5, 20.2)
+2025-04-07 17:22:55,429 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,430 - __main__ - INFO - Set Client Position: (3.0, 1.5, 20.2)
+2025-04-07 17:22:55,452 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,467 - __main__ - INFO - Set Client Position: (2.9, 1.5, 20.3)
+2025-04-07 17:22:55,497 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,497 - __main__ - INFO - Set Client Position: (2.7, 1.5, 20.4)
+2025-04-07 17:22:55,519 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,520 - __main__ - INFO - Set Client Position: (2.6, 1.5, 20.4)
+2025-04-07 17:22:55,565 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,566 - __main__ - INFO - Set Client Position: (2.4, 1.5, 20.5)
+2025-04-07 17:22:55,588 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,606 - __main__ - INFO - Set Client Position: (2.3, 1.5, 20.5)
+2025-04-07 17:22:55,620 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,621 - __main__ - INFO - Set Client Position: (2.2, 1.5, 20.5)
+2025-04-07 17:22:55,632 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,633 - __main__ - INFO - Set Client Position: (2.1, 1.5, 20.4)
+2025-04-07 17:22:55,655 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,673 - __main__ - INFO - Set Client Position: (1.9, 1.5, 20.4)
+2025-04-07 17:22:55,688 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,699 - __main__ - INFO - Set Client Position: (1.8, 1.5, 20.4)
+2025-04-07 17:22:55,710 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,719 - __main__ - INFO - Set Client Position: (1.7, 1.5, 20.4)
+2025-04-07 17:22:55,734 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,735 - __main__ - INFO - Set Client Position: (1.6, 1.5, 20.3)
+2025-04-07 17:22:55,797 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,797 - __main__ - INFO - Set Client Position: (1.3, 1.5, 20.3)
+2025-04-07 17:22:55,819 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,855 - __main__ - INFO - Set Client Position: (1.1, 1.5, 20.2)
+2025-04-07 17:22:55,869 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,869 - __main__ - INFO - Set Client Position: (0.9, 1.5, 20.2)
+2025-04-07 17:22:55,892 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,912 - __main__ - INFO - Set Client Position: (0.8, 1.5, 20.2)
+2025-04-07 17:22:55,924 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,924 - __main__ - INFO - Set Client Position: (0.7, 1.5, 20.1)
+2025-04-07 17:22:55,944 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:55,974 - __main__ - INFO - Set Client Position: (0.6, 1.5, 20.1)
+2025-04-07 17:22:55,987 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:56,022 - __main__ - INFO - Set Client Position: (0.3, 1.5, 20.1)
+2025-04-07 17:22:56,034 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:56,034 - __main__ - INFO - Set Client Position: (0.1, 1.5, 20.0)
+2025-04-07 17:22:56,055 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:56,075 - __main__ - INFO - Set Client Position: (0.0, 1.5, 20.0)
+2025-04-07 17:22:56,087 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:56,088 - __main__ - INFO - Set Client Position: (-0.1, 1.5, 20.0)
+2025-04-07 17:22:56,099 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:56,119 - __main__ - INFO - Set Client Position: (-0.2, 1.5, 20.1)
+2025-04-07 17:22:56,134 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:56,135 - __main__ - INFO - Set Client Position: (-0.3, 1.5, 20.1)
+2025-04-07 17:22:56,146 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:56,147 - __main__ - INFO - Set Client Position: (-0.3, 1.5, 20.1)
+2025-04-07 17:22:56,169 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:56,190 - __main__ - INFO - Set Client Position: (-0.4, 1.5, 20.1)
+2025-04-07 17:22:56,201 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:56,202 - __main__ - INFO - Set Client Position: (-0.5, 1.5, 20.1)
+2025-04-07 17:22:56,263 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:22:56,264 - __main__ - INFO - Set Client Position: (-0.5, 1.5, 20.1)
+2025-04-07 17:23:31,128 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,166 - __main__ - INFO - Set Client Position: (-0.5, 1.5, 20.1)
+2025-04-07 17:23:31,178 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,179 - __main__ - INFO - Set Client Position: (-0.4, 1.5, 20.1)
+2025-04-07 17:23:31,200 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,240 - __main__ - INFO - Set Client Position: (-0.4, 1.5, 20.1)
+2025-04-07 17:23:31,253 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,255 - __main__ - INFO - Set Client Position: (-0.3, 1.5, 20.2)
+2025-04-07 17:23:31,276 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,315 - __main__ - INFO - Set Client Position: (-0.2, 1.5, 20.2)
+2025-04-07 17:23:31,330 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,332 - __main__ - INFO - Set Client Position: (-0.1, 1.5, 20.2)
+2025-04-07 17:23:31,345 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,372 - __main__ - INFO - Set Client Position: (0.0, 1.5, 20.3)
+2025-04-07 17:23:31,385 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,386 - __main__ - INFO - Set Client Position: (0.2, 1.5, 20.3)
+2025-04-07 17:23:31,398 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,435 - __main__ - INFO - Set Client Position: (0.3, 1.5, 20.4)
+2025-04-07 17:23:31,451 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,451 - __main__ - INFO - Set Client Position: (0.5, 1.5, 20.5)
+2025-04-07 17:23:31,487 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,490 - __main__ - INFO - Set Client Position: (0.6, 1.5, 20.6)
+2025-04-07 17:23:31,502 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,503 - __main__ - INFO - Set Client Position: (0.8, 1.5, 20.6)
+2025-04-07 17:23:31,527 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,558 - __main__ - INFO - Set Client Position: (0.9, 1.5, 20.7)
+2025-04-07 17:23:31,571 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,571 - __main__ - INFO - Set Client Position: (1.1, 1.5, 20.8)
+2025-04-07 17:23:31,629 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,630 - __main__ - INFO - Set Client Position: (1.2, 1.5, 20.8)
+2025-04-07 17:23:31,642 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,679 - __main__ - INFO - Set Client Position: (1.4, 1.5, 21.0)
+2025-04-07 17:23:31,691 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,692 - __main__ - INFO - Set Client Position: (1.6, 1.5, 21.1)
+2025-04-07 17:23:31,714 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,732 - __main__ - INFO - Set Client Position: (1.7, 1.5, 21.1)
+2025-04-07 17:23:31,745 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,746 - __main__ - INFO - Set Client Position: (1.8, 1.5, 21.2)
+2025-04-07 17:23:31,756 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,795 - __main__ - INFO - Set Client Position: (1.9, 1.5, 21.2)
+2025-04-07 17:23:31,808 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,809 - __main__ - INFO - Set Client Position: (2.1, 1.5, 21.3)
+2025-04-07 17:23:31,852 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,895 - __main__ - INFO - Set Client Position: (2.2, 1.5, 21.4)
+2025-04-07 17:23:31,908 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,909 - __main__ - INFO - Set Client Position: (2.5, 1.5, 21.5)
+2025-04-07 17:23:31,957 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,958 - __main__ - INFO - Set Client Position: (2.5, 1.5, 21.6)
+2025-04-07 17:23:31,981 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:31,997 - __main__ - INFO - Set Client Position: (2.6, 1.5, 21.6)
+2025-04-07 17:23:32,010 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,011 - __main__ - INFO - Set Client Position: (2.6, 1.5, 21.6)
+2025-04-07 17:23:32,022 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,080 - __main__ - INFO - Set Client Position: (2.6, 1.5, 21.6)
+2025-04-07 17:23:32,129 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,131 - __main__ - INFO - Set Client Position: (2.7, 1.5, 21.6)
+2025-04-07 17:23:32,143 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,181 - __main__ - INFO - Set Client Position: (2.7, 1.5, 21.7)
+2025-04-07 17:23:32,194 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,195 - __main__ - INFO - Set Client Position: (2.9, 1.5, 21.7)
+2025-04-07 17:23:32,218 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,236 - __main__ - INFO - Set Client Position: (3.0, 1.5, 21.8)
+2025-04-07 17:23:32,251 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,299 - __main__ - INFO - Set Client Position: (3.0, 1.5, 21.8)
+2025-04-07 17:23:32,312 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,313 - __main__ - INFO - Set Client Position: (3.3, 1.5, 22.0)
+2025-04-07 17:23:32,338 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,364 - __main__ - INFO - Set Client Position: (3.4, 1.5, 22.0)
+2025-04-07 17:23:32,377 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,378 - __main__ - INFO - Set Client Position: (3.5, 1.5, 22.1)
+2025-04-07 17:23:32,413 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,414 - __main__ - INFO - Set Client Position: (3.7, 1.5, 22.2)
+2025-04-07 17:23:32,436 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,469 - __main__ - INFO - Set Client Position: (3.8, 1.5, 22.3)
+2025-04-07 17:23:32,482 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,483 - __main__ - INFO - Set Client Position: (4.1, 1.5, 22.4)
+2025-04-07 17:23:32,527 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,528 - __main__ - INFO - Set Client Position: (4.2, 1.5, 22.5)
+2025-04-07 17:23:32,540 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,542 - __main__ - INFO - Set Client Position: (4.3, 1.5, 22.6)
+2025-04-07 17:23:32,584 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,586 - __main__ - INFO - Set Client Position: (4.5, 1.5, 22.7)
+2025-04-07 17:23:32,618 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,650 - __main__ - INFO - Set Client Position: (4.6, 1.5, 22.8)
+2025-04-07 17:23:32,662 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,662 - __main__ - INFO - Set Client Position: (4.8, 1.5, 22.9)
+2025-04-07 17:23:32,684 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,722 - __main__ - INFO - Set Client Position: (4.9, 1.5, 23.0)
+2025-04-07 17:23:32,735 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,736 - __main__ - INFO - Set Client Position: (5.1, 1.5, 23.1)
+2025-04-07 17:23:32,759 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,797 - __main__ - INFO - Set Client Position: (5.2, 1.5, 23.2)
+2025-04-07 17:23:32,810 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,810 - __main__ - INFO - Set Client Position: (5.4, 1.5, 23.3)
+2025-04-07 17:23:32,853 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,897 - __main__ - INFO - Set Client Position: (5.5, 1.5, 23.4)
+2025-04-07 17:23:32,910 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,911 - __main__ - INFO - Set Client Position: (5.7, 1.5, 23.7)
+2025-04-07 17:23:32,961 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:32,962 - __main__ - INFO - Set Client Position: (5.8, 1.5, 23.9)
+2025-04-07 17:23:32,984 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:33,022 - __main__ - INFO - Set Client Position: (5.8, 1.5, 24.0)
+2025-04-07 17:23:33,036 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:33,037 - __main__ - INFO - Set Client Position: (5.9, 1.5, 24.2)
+2025-04-07 17:23:33,060 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:33,102 - __main__ - INFO - Set Client Position: (5.9, 1.5, 24.4)
+2025-04-07 17:23:33,117 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:33,117 - __main__ - INFO - Set Client Position: (6.0, 1.5, 24.6)
+2025-04-07 17:23:33,139 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:33,181 - __main__ - INFO - Set Client Position: (6.0, 1.5, 24.8)
+2025-04-07 17:23:33,194 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:33,195 - __main__ - INFO - Set Client Position: (6.0, 1.5, 25.0)
+2025-04-07 17:23:33,246 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:33,247 - __main__ - INFO - Set Client Position: (6.1, 1.5, 25.3)
+2025-04-07 17:23:33,269 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:33,293 - __main__ - INFO - Set Client Position: (6.1, 1.5, 25.4)
+2025-04-07 17:23:33,304 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:33,358 - __main__ - INFO - Set Client Position: (6.2, 1.5, 25.5)
+2025-04-07 17:23:33,373 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:33,374 - __main__ - INFO - Set Client Position: (6.2, 1.5, 25.9)
+2025-04-07 17:23:33,396 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:33,437 - __main__ - INFO - Set Client Position: (6.3, 1.5, 26.0)
+2025-04-07 17:23:33,449 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:33,450 - __main__ - INFO - Set Client Position: (6.3, 1.5, 26.2)
+2025-04-07 17:23:33,473 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:33,513 - __main__ - INFO - Set Client Position: (6.4, 1.5, 26.4)
+2025-04-07 17:23:33,526 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:33,526 - __main__ - INFO - Set Client Position: (6.4, 1.5, 26.6)
+2025-04-07 17:23:33,549 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:33,587 - __main__ - INFO - Set Client Position: (6.5, 1.5, 26.7)
+2025-04-07 17:23:33,600 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:33,601 - __main__ - INFO - Set Client Position: (6.5, 1.5, 26.9)
+2025-04-07 17:23:33,653 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:33,654 - __main__ - INFO - Set Client Position: (6.5, 1.5, 27.0)
+2025-04-07 17:23:33,677 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:33,718 - __main__ - INFO - Set Client Position: (6.5, 1.5, 27.1)
+2025-04-07 17:23:33,732 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:23:33,732 - __main__ - INFO - Set Client Position: (6.6, 1.5, 27.1)
+2025-04-07 17:25:19,331 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:25:19,332 - __main__ - INFO - Set Client Position: (6.5, 1.5, 27.2)
+2025-04-07 17:25:19,344 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:25:19,345 - __main__ - INFO - Set Client Position: (6.5, 1.5, 27.2)
+2025-04-07 17:25:19,367 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:25:19,396 - __main__ - INFO - Set Client Position: (6.5, 1.5, 27.2)
+2025-04-07 17:25:19,410 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:25:19,410 - __main__ - INFO - Set Client Position: (6.4, 1.5, 27.2)
+2025-04-07 17:25:19,432 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:25:19,468 - __main__ - INFO - Set Client Position: (6.3, 1.5, 27.3)
+2025-04-07 17:25:19,481 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:25:19,516 - __main__ - INFO - Set Client Position: (6.2, 1.5, 27.3)
+2025-04-07 17:25:19,528 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:25:19,564 - __main__ - INFO - Set Client Position: (6.0, 1.5, 27.4)
+2025-04-07 17:25:19,577 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:25:19,577 - __main__ - INFO - Set Client Position: (5.8, 1.5, 27.5)
+2025-04-07 17:25:19,599 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:25:19,634 - __main__ - INFO - Set Client Position: (5.7, 1.5, 27.6)
+2025-04-07 17:25:19,647 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:25:19,648 - __main__ - INFO - Set Client Position: (5.5, 1.5, 27.7)
+2025-04-07 17:25:19,696 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:25:19,696 - __main__ - INFO - Set Client Position: (5.3, 1.5, 27.8)
+2025-04-07 17:25:19,744 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:25:19,746 - __main__ - INFO - Set Client Position: (5.1, 1.5, 27.9)
+2025-04-07 17:25:19,793 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:25:19,795 - __main__ - INFO - Set Client Position: (4.9, 1.5, 28.0)
+2025-04-07 17:25:19,843 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:25:19,843 - __main__ - INFO - Set Client Position: (4.8, 1.5, 28.0)
+2025-04-07 17:25:19,865 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:25:19,899 - __main__ - INFO - Set Client Position: (4.8, 1.5, 28.0)
+2025-04-07 17:25:19,912 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:25:19,913 - __main__ - INFO - Set Client Position: (4.8, 1.5, 28.1)
+2025-04-07 17:29:18,279 - __main__ - DEBUG - [36mVerbose [DEBUG] logging enabled. Detailed messages will now be shown.[0m
+2025-04-07 17:29:18,281 - __main__ - INFO - Server address: [36m127.0.0.1[0m
+2025-04-07 17:29:18,281 - __main__ - INFO - Server port: [36m9000[0m
+2025-04-07 17:29:26,856 - __main__ - INFO - [93mDetected Win32 platform[0m
+2025-04-07 17:29:26,857 - __main__ - DEBUG - Writing shared save to: profile0.cms21b
+2025-04-07 17:29:26,858 - __main__ - INFO - Successfully written save data.
+2025-04-07 17:29:26,858 - __main__ - INFO - [36mIt is now safe to launch the game.[0m
+2025-04-07 17:30:17,167 - __main__ - DEBUG - Decoded opcode: 0006
+2025-04-07 17:30:17,178 - __main__ - DEBUG - Decoded opcode: Suce
+2025-04-07 17:30:17,503 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:30:17,503 - __main__ - INFO - Set Client Position: (17.2, 1.5, 17.3)
+2025-04-07 17:30:20,535 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:30:20,535 - __main__ - INFO - Set Client Position: (3.3, 8.2, 0.2)
+2025-04-07 17:30:25,219 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:30:25,221 - __main__ - INFO - Set Client Position: (4.6, 1.5, 8.2)
+2025-04-07 17:31:17,929 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:17,929 - __main__ - INFO - Set Client Position: (4.6, 1.5, 8.2)
+2025-04-07 17:31:17,962 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:17,962 - __main__ - INFO - Set Client Position: (4.6, 1.5, 8.3)
+2025-04-07 17:31:17,984 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:17,984 - __main__ - INFO - Set Client Position: (4.6, 1.5, 8.3)
+2025-04-07 17:31:18,005 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,006 - __main__ - INFO - Set Client Position: (4.6, 1.5, 8.4)
+2025-04-07 17:31:18,039 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,039 - __main__ - INFO - Set Client Position: (4.6, 1.5, 8.4)
+2025-04-07 17:31:18,073 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,073 - __main__ - INFO - Set Client Position: (4.5, 1.5, 8.5)
+2025-04-07 17:31:18,095 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,095 - __main__ - INFO - Set Client Position: (4.5, 1.5, 8.6)
+2025-04-07 17:31:18,128 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,128 - __main__ - INFO - Set Client Position: (4.5, 1.5, 8.8)
+2025-04-07 17:31:18,151 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,151 - __main__ - INFO - Set Client Position: (4.5, 1.5, 8.9)
+2025-04-07 17:31:18,174 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,174 - __main__ - INFO - Set Client Position: (4.5, 1.5, 9.0)
+2025-04-07 17:31:18,197 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,197 - __main__ - INFO - Set Client Position: (4.5, 1.5, 9.1)
+2025-04-07 17:31:18,219 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,220 - __main__ - INFO - Set Client Position: (4.5, 1.5, 9.2)
+2025-04-07 17:31:18,242 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,242 - __main__ - INFO - Set Client Position: (4.5, 1.5, 9.3)
+2025-04-07 17:31:18,263 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,264 - __main__ - INFO - Set Client Position: (4.6, 1.5, 9.5)
+2025-04-07 17:31:18,286 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,287 - __main__ - INFO - Set Client Position: (4.6, 1.5, 9.5)
+2025-04-07 17:31:18,309 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,309 - __main__ - INFO - Set Client Position: (4.7, 1.5, 9.6)
+2025-04-07 17:31:18,331 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,332 - __main__ - INFO - Set Client Position: (4.7, 1.5, 9.7)
+2025-04-07 17:31:18,353 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,353 - __main__ - INFO - Set Client Position: (4.8, 1.5, 9.8)
+2025-04-07 17:31:18,376 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,376 - __main__ - INFO - Set Client Position: (4.8, 1.5, 9.9)
+2025-04-07 17:31:18,398 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,399 - __main__ - INFO - Set Client Position: (4.9, 1.5, 10.0)
+2025-04-07 17:31:18,420 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,421 - __main__ - INFO - Set Client Position: (5.0, 1.5, 10.1)
+2025-04-07 17:31:18,442 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,443 - __main__ - INFO - Set Client Position: (5.0, 1.5, 10.2)
+2025-04-07 17:31:18,464 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,465 - __main__ - INFO - Set Client Position: (5.1, 1.5, 10.3)
+2025-04-07 17:31:18,486 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,487 - __main__ - INFO - Set Client Position: (5.1, 1.5, 10.4)
+2025-04-07 17:31:18,508 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,509 - __main__ - INFO - Set Client Position: (5.2, 1.5, 10.5)
+2025-04-07 17:31:18,530 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,531 - __main__ - INFO - Set Client Position: (5.2, 1.5, 10.6)
+2025-04-07 17:31:18,553 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,553 - __main__ - INFO - Set Client Position: (5.3, 1.5, 10.7)
+2025-04-07 17:31:18,575 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,575 - __main__ - INFO - Set Client Position: (5.4, 1.5, 10.8)
+2025-04-07 17:31:18,598 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,598 - __main__ - INFO - Set Client Position: (5.4, 1.5, 10.9)
+2025-04-07 17:31:18,620 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,621 - __main__ - INFO - Set Client Position: (5.5, 1.5, 10.9)
+2025-04-07 17:31:18,641 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,642 - __main__ - INFO - Set Client Position: (5.5, 1.5, 11.0)
+2025-04-07 17:31:18,664 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,664 - __main__ - INFO - Set Client Position: (5.5, 1.5, 11.1)
+2025-04-07 17:31:18,685 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,686 - __main__ - INFO - Set Client Position: (5.5, 1.5, 11.2)
+2025-04-07 17:31:18,708 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,708 - __main__ - INFO - Set Client Position: (5.5, 1.5, 11.3)
+2025-04-07 17:31:18,730 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,731 - __main__ - INFO - Set Client Position: (5.5, 1.5, 11.4)
+2025-04-07 17:31:18,753 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,753 - __main__ - INFO - Set Client Position: (5.5, 1.5, 11.5)
+2025-04-07 17:31:18,774 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,775 - __main__ - INFO - Set Client Position: (5.5, 1.5, 11.6)
+2025-04-07 17:31:18,786 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,787 - __main__ - INFO - Set Client Position: (5.5, 1.5, 11.7)
+2025-04-07 17:31:18,809 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,810 - __main__ - INFO - Set Client Position: (5.5, 1.5, 11.8)
+2025-04-07 17:31:18,831 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,832 - __main__ - INFO - Set Client Position: (5.4, 1.5, 11.9)
+2025-04-07 17:31:18,853 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,854 - __main__ - INFO - Set Client Position: (5.4, 1.5, 12.0)
+2025-04-07 17:31:18,875 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,875 - __main__ - INFO - Set Client Position: (5.4, 1.5, 12.1)
+2025-04-07 17:31:18,897 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,897 - __main__ - INFO - Set Client Position: (5.4, 1.5, 12.3)
+2025-04-07 17:31:18,920 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,920 - __main__ - INFO - Set Client Position: (5.4, 1.5, 12.4)
+2025-04-07 17:31:18,942 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,942 - __main__ - INFO - Set Client Position: (5.3, 1.5, 12.5)
+2025-04-07 17:31:18,954 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,954 - __main__ - INFO - Set Client Position: (5.3, 1.5, 12.6)
+2025-04-07 17:31:18,976 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,976 - __main__ - INFO - Set Client Position: (5.3, 1.5, 12.7)
+2025-04-07 17:31:18,998 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:18,998 - __main__ - INFO - Set Client Position: (5.3, 1.5, 12.8)
+2025-04-07 17:31:19,020 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,020 - __main__ - INFO - Set Client Position: (5.3, 1.5, 12.9)
+2025-04-07 17:31:19,042 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,042 - __main__ - INFO - Set Client Position: (5.3, 1.5, 13.0)
+2025-04-07 17:31:19,064 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,065 - __main__ - INFO - Set Client Position: (5.3, 1.5, 13.1)
+2025-04-07 17:31:19,087 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,087 - __main__ - INFO - Set Client Position: (5.3, 1.5, 13.1)
+2025-04-07 17:31:19,110 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,110 - __main__ - INFO - Set Client Position: (5.4, 1.5, 13.2)
+2025-04-07 17:31:19,122 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,123 - __main__ - INFO - Set Client Position: (5.4, 1.5, 13.3)
+2025-04-07 17:31:19,144 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,145 - __main__ - INFO - Set Client Position: (5.5, 1.5, 13.4)
+2025-04-07 17:31:19,167 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,168 - __main__ - INFO - Set Client Position: (5.5, 1.5, 13.5)
+2025-04-07 17:31:19,189 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,189 - __main__ - INFO - Set Client Position: (5.6, 1.5, 13.6)
+2025-04-07 17:31:19,211 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,212 - __main__ - INFO - Set Client Position: (5.6, 1.5, 13.6)
+2025-04-07 17:31:19,233 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,234 - __main__ - INFO - Set Client Position: (5.7, 1.5, 13.7)
+2025-04-07 17:31:19,255 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,256 - __main__ - INFO - Set Client Position: (5.7, 1.5, 13.8)
+2025-04-07 17:31:19,267 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,268 - __main__ - INFO - Set Client Position: (5.7, 1.5, 13.8)
+2025-04-07 17:31:19,290 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,290 - __main__ - INFO - Set Client Position: (5.8, 1.5, 13.9)
+2025-04-07 17:31:19,313 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,313 - __main__ - INFO - Set Client Position: (5.8, 1.5, 13.9)
+2025-04-07 17:31:19,335 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,336 - __main__ - INFO - Set Client Position: (5.8, 1.5, 13.9)
+2025-04-07 17:31:19,359 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,359 - __main__ - INFO - Set Client Position: (5.8, 1.5, 14.0)
+2025-04-07 17:31:19,370 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,370 - __main__ - INFO - Set Client Position: (5.8, 1.5, 14.0)
+2025-04-07 17:31:19,412 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,413 - __main__ - INFO - Set Client Position: (5.8, 1.5, 14.0)
+2025-04-07 17:31:19,725 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,725 - __main__ - INFO - Set Client Position: (5.8, 1.5, 14.0)
+2025-04-07 17:31:19,737 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,737 - __main__ - INFO - Set Client Position: (5.8, 1.5, 13.9)
+2025-04-07 17:31:19,759 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,760 - __main__ - INFO - Set Client Position: (5.8, 1.5, 13.9)
+2025-04-07 17:31:19,782 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,782 - __main__ - INFO - Set Client Position: (5.8, 1.5, 13.9)
+2025-04-07 17:31:19,803 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,803 - __main__ - INFO - Set Client Position: (5.7, 1.5, 13.8)
+2025-04-07 17:31:19,824 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,825 - __main__ - INFO - Set Client Position: (5.7, 1.5, 13.8)
+2025-04-07 17:31:19,836 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,837 - __main__ - INFO - Set Client Position: (5.7, 1.5, 13.7)
+2025-04-07 17:31:19,859 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,859 - __main__ - INFO - Set Client Position: (5.6, 1.5, 13.6)
+2025-04-07 17:31:19,882 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,882 - __main__ - INFO - Set Client Position: (5.6, 1.5, 13.6)
+2025-04-07 17:31:19,903 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,904 - __main__ - INFO - Set Client Position: (5.6, 1.5, 13.5)
+2025-04-07 17:31:19,925 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,926 - __main__ - INFO - Set Client Position: (5.5, 1.5, 13.4)
+2025-04-07 17:31:19,947 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,948 - __main__ - INFO - Set Client Position: (5.5, 1.5, 13.3)
+2025-04-07 17:31:19,969 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,970 - __main__ - INFO - Set Client Position: (5.4, 1.5, 13.2)
+2025-04-07 17:31:19,991 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:19,992 - __main__ - INFO - Set Client Position: (5.4, 1.5, 13.1)
+2025-04-07 17:31:20,014 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:20,015 - __main__ - INFO - Set Client Position: (5.3, 1.5, 13.0)
+2025-04-07 17:31:20,037 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:20,037 - __main__ - INFO - Set Client Position: (5.3, 1.5, 12.9)
+2025-04-07 17:31:20,059 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:20,060 - __main__ - INFO - Set Client Position: (5.2, 1.5, 12.8)
+2025-04-07 17:31:20,071 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:20,072 - __main__ - INFO - Set Client Position: (5.2, 1.5, 12.7)
+2025-04-07 17:31:20,094 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:20,094 - __main__ - INFO - Set Client Position: (5.2, 1.5, 12.6)
+2025-04-07 17:31:20,117 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:20,118 - __main__ - INFO - Set Client Position: (5.1, 1.5, 12.6)
+2025-04-07 17:31:20,140 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:20,140 - __main__ - INFO - Set Client Position: (5.1, 1.5, 12.5)
+2025-04-07 17:31:20,161 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:20,162 - __main__ - INFO - Set Client Position: (5.1, 1.5, 12.5)
+2025-04-07 17:31:20,183 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:20,184 - __main__ - INFO - Set Client Position: (5.1, 1.5, 12.4)
+2025-04-07 17:31:20,205 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:20,206 - __main__ - INFO - Set Client Position: (5.0, 1.5, 12.4)
+2025-04-07 17:31:20,216 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:20,217 - __main__ - INFO - Set Client Position: (5.0, 1.5, 12.3)
+2025-04-07 17:31:20,238 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:20,238 - __main__ - INFO - Set Client Position: (5.0, 1.5, 12.3)
+2025-04-07 17:31:20,271 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:31:20,272 - __main__ - INFO - Set Client Position: (5.0, 1.5, 12.3)
+2025-04-07 17:32:03,374 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,374 - __main__ - INFO - Set Client Position: (5.0, 1.5, 12.3)
+2025-04-07 17:32:03,396 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,396 - __main__ - INFO - Set Client Position: (5.0, 1.5, 12.4)
+2025-04-07 17:32:03,419 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,420 - __main__ - INFO - Set Client Position: (5.0, 1.5, 12.4)
+2025-04-07 17:32:03,441 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,442 - __main__ - INFO - Set Client Position: (5.0, 1.5, 12.4)
+2025-04-07 17:32:03,464 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,464 - __main__ - INFO - Set Client Position: (5.0, 1.5, 12.5)
+2025-04-07 17:32:03,486 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,486 - __main__ - INFO - Set Client Position: (5.0, 1.5, 12.6)
+2025-04-07 17:32:03,508 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,509 - __main__ - INFO - Set Client Position: (5.0, 1.5, 12.6)
+2025-04-07 17:32:03,530 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,530 - __main__ - INFO - Set Client Position: (5.0, 1.5, 12.7)
+2025-04-07 17:32:03,552 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,553 - __main__ - INFO - Set Client Position: (5.0, 1.5, 12.8)
+2025-04-07 17:32:03,574 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,574 - __main__ - INFO - Set Client Position: (5.0, 1.5, 12.9)
+2025-04-07 17:32:03,595 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,596 - __main__ - INFO - Set Client Position: (5.0, 1.5, 13.0)
+2025-04-07 17:32:03,618 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,619 - __main__ - INFO - Set Client Position: (5.0, 1.5, 13.2)
+2025-04-07 17:32:03,640 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,640 - __main__ - INFO - Set Client Position: (5.0, 1.5, 13.3)
+2025-04-07 17:32:03,662 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,662 - __main__ - INFO - Set Client Position: (5.0, 1.5, 13.4)
+2025-04-07 17:32:03,684 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,684 - __main__ - INFO - Set Client Position: (5.0, 1.5, 13.5)
+2025-04-07 17:32:03,706 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,706 - __main__ - INFO - Set Client Position: (5.0, 1.5, 13.6)
+2025-04-07 17:32:03,729 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,729 - __main__ - INFO - Set Client Position: (5.0, 1.5, 13.7)
+2025-04-07 17:32:03,740 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,741 - __main__ - INFO - Set Client Position: (5.0, 1.5, 13.8)
+2025-04-07 17:32:03,762 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,762 - __main__ - INFO - Set Client Position: (5.0, 1.5, 13.9)
+2025-04-07 17:32:03,784 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,784 - __main__ - INFO - Set Client Position: (5.0, 1.5, 14.0)
+2025-04-07 17:32:03,805 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,806 - __main__ - INFO - Set Client Position: (5.0, 1.5, 14.1)
+2025-04-07 17:32:03,827 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,828 - __main__ - INFO - Set Client Position: (5.0, 1.5, 14.2)
+2025-04-07 17:32:03,850 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,850 - __main__ - INFO - Set Client Position: (5.0, 1.5, 14.3)
+2025-04-07 17:32:03,871 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,872 - __main__ - INFO - Set Client Position: (5.0, 1.5, 14.4)
+2025-04-07 17:32:03,894 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,894 - __main__ - INFO - Set Client Position: (5.0, 1.5, 14.5)
+2025-04-07 17:32:03,916 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,916 - __main__ - INFO - Set Client Position: (5.0, 1.5, 14.6)
+2025-04-07 17:32:03,938 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,938 - __main__ - INFO - Set Client Position: (5.0, 1.5, 14.7)
+2025-04-07 17:32:03,960 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,961 - __main__ - INFO - Set Client Position: (5.0, 1.5, 14.8)
+2025-04-07 17:32:03,982 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:03,982 - __main__ - INFO - Set Client Position: (5.0, 1.5, 15.0)
+2025-04-07 17:32:04,004 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,004 - __main__ - INFO - Set Client Position: (5.0, 1.5, 15.1)
+2025-04-07 17:32:04,015 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,016 - __main__ - INFO - Set Client Position: (5.0, 1.5, 15.2)
+2025-04-07 17:32:04,038 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,038 - __main__ - INFO - Set Client Position: (5.0, 1.5, 15.3)
+2025-04-07 17:32:04,060 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,060 - __main__ - INFO - Set Client Position: (5.0, 1.5, 15.4)
+2025-04-07 17:32:04,081 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,081 - __main__ - INFO - Set Client Position: (5.0, 1.5, 15.5)
+2025-04-07 17:32:04,103 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,103 - __main__ - INFO - Set Client Position: (5.0, 1.5, 15.6)
+2025-04-07 17:32:04,126 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,126 - __main__ - INFO - Set Client Position: (5.0, 1.5, 15.7)
+2025-04-07 17:32:04,148 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,149 - __main__ - INFO - Set Client Position: (5.0, 1.5, 15.8)
+2025-04-07 17:32:04,170 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,171 - __main__ - INFO - Set Client Position: (5.0, 1.5, 15.9)
+2025-04-07 17:32:04,192 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,193 - __main__ - INFO - Set Client Position: (5.0, 1.5, 16.0)
+2025-04-07 17:32:04,214 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,214 - __main__ - INFO - Set Client Position: (5.0, 1.5, 16.1)
+2025-04-07 17:32:04,236 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,237 - __main__ - INFO - Set Client Position: (5.0, 1.5, 16.2)
+2025-04-07 17:32:04,247 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,248 - __main__ - INFO - Set Client Position: (5.0, 1.5, 16.3)
+2025-04-07 17:32:04,269 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,269 - __main__ - INFO - Set Client Position: (5.0, 1.5, 16.4)
+2025-04-07 17:32:04,300 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,301 - __main__ - INFO - Set Client Position: (5.0, 1.5, 16.5)
+2025-04-07 17:32:04,312 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,312 - __main__ - INFO - Set Client Position: (5.0, 1.5, 16.6)
+2025-04-07 17:32:04,333 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,333 - __main__ - INFO - Set Client Position: (5.0, 1.5, 16.7)
+2025-04-07 17:32:04,355 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,356 - __main__ - INFO - Set Client Position: (5.0, 1.5, 16.8)
+2025-04-07 17:32:04,377 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,378 - __main__ - INFO - Set Client Position: (5.0, 1.5, 16.9)
+2025-04-07 17:32:04,399 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,400 - __main__ - INFO - Set Client Position: (4.9, 1.5, 17.0)
+2025-04-07 17:32:04,422 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,422 - __main__ - INFO - Set Client Position: (4.9, 1.5, 17.1)
+2025-04-07 17:32:04,444 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,444 - __main__ - INFO - Set Client Position: (4.9, 1.5, 17.2)
+2025-04-07 17:32:04,466 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,466 - __main__ - INFO - Set Client Position: (4.8, 1.5, 17.3)
+2025-04-07 17:32:04,488 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,488 - __main__ - INFO - Set Client Position: (4.8, 1.5, 17.4)
+2025-04-07 17:32:04,510 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,511 - __main__ - INFO - Set Client Position: (4.7, 1.5, 17.5)
+2025-04-07 17:32:04,522 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,522 - __main__ - INFO - Set Client Position: (4.7, 1.5, 17.5)
+2025-04-07 17:32:04,544 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,544 - __main__ - INFO - Set Client Position: (4.6, 1.5, 17.6)
+2025-04-07 17:32:04,566 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,566 - __main__ - INFO - Set Client Position: (4.5, 1.5, 17.7)
+2025-04-07 17:32:04,588 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,588 - __main__ - INFO - Set Client Position: (4.4, 1.5, 17.7)
+2025-04-07 17:32:04,610 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,610 - __main__ - INFO - Set Client Position: (4.4, 1.5, 17.8)
+2025-04-07 17:32:04,632 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,632 - __main__ - INFO - Set Client Position: (4.3, 1.5, 17.8)
+2025-04-07 17:32:04,653 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,653 - __main__ - INFO - Set Client Position: (4.3, 1.5, 17.9)
+2025-04-07 17:32:04,675 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,675 - __main__ - INFO - Set Client Position: (4.2, 1.5, 17.9)
+2025-04-07 17:32:04,696 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,697 - __main__ - INFO - Set Client Position: (4.2, 1.5, 18.0)
+2025-04-07 17:32:04,719 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,719 - __main__ - INFO - Set Client Position: (4.2, 1.5, 18.0)
+2025-04-07 17:32:04,753 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:04,754 - __main__ - INFO - Set Client Position: (4.1, 1.5, 18.0)
+2025-04-07 17:32:05,867 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:05,868 - __main__ - INFO - Set Client Position: (4.1, 1.5, 18.0)
+2025-04-07 17:32:06,038 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,039 - __main__ - INFO - Set Client Position: (4.1, 1.5, 18.0)
+2025-04-07 17:32:06,062 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,062 - __main__ - INFO - Set Client Position: (4.1, 1.5, 18.1)
+2025-04-07 17:32:06,083 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,084 - __main__ - INFO - Set Client Position: (4.1, 1.5, 18.1)
+2025-04-07 17:32:06,106 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,106 - __main__ - INFO - Set Client Position: (4.1, 1.5, 18.1)
+2025-04-07 17:32:06,128 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,128 - __main__ - INFO - Set Client Position: (4.1, 1.5, 18.2)
+2025-04-07 17:32:06,151 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,151 - __main__ - INFO - Set Client Position: (4.1, 1.5, 18.2)
+2025-04-07 17:32:06,173 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,173 - __main__ - INFO - Set Client Position: (4.1, 1.5, 18.3)
+2025-04-07 17:32:06,184 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,184 - __main__ - INFO - Set Client Position: (4.1, 1.5, 18.3)
+2025-04-07 17:32:06,205 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,206 - __main__ - INFO - Set Client Position: (4.1, 1.5, 18.4)
+2025-04-07 17:32:06,228 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,228 - __main__ - INFO - Set Client Position: (4.1, 1.5, 18.5)
+2025-04-07 17:32:06,249 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,250 - __main__ - INFO - Set Client Position: (4.1, 1.5, 18.6)
+2025-04-07 17:32:06,271 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,272 - __main__ - INFO - Set Client Position: (4.1, 1.5, 18.7)
+2025-04-07 17:32:06,293 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,293 - __main__ - INFO - Set Client Position: (4.1, 1.5, 18.8)
+2025-04-07 17:32:06,314 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,315 - __main__ - INFO - Set Client Position: (4.1, 1.5, 18.9)
+2025-04-07 17:32:06,337 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,337 - __main__ - INFO - Set Client Position: (4.1, 1.5, 19.0)
+2025-04-07 17:32:06,359 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,359 - __main__ - INFO - Set Client Position: (4.1, 1.5, 19.1)
+2025-04-07 17:32:06,381 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,381 - __main__ - INFO - Set Client Position: (4.1, 1.5, 19.2)
+2025-04-07 17:32:06,403 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,403 - __main__ - INFO - Set Client Position: (4.1, 1.5, 19.3)
+2025-04-07 17:32:06,414 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,414 - __main__ - INFO - Set Client Position: (4.1, 1.5, 19.4)
+2025-04-07 17:32:06,436 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,436 - __main__ - INFO - Set Client Position: (4.1, 1.5, 19.5)
+2025-04-07 17:32:06,459 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,459 - __main__ - INFO - Set Client Position: (4.1, 1.5, 19.6)
+2025-04-07 17:32:06,481 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,482 - __main__ - INFO - Set Client Position: (4.1, 1.5, 19.7)
+2025-04-07 17:32:06,503 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,503 - __main__ - INFO - Set Client Position: (4.1, 1.5, 19.7)
+2025-04-07 17:32:06,524 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,525 - __main__ - INFO - Set Client Position: (4.1, 1.5, 19.8)
+2025-04-07 17:32:06,546 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,547 - __main__ - INFO - Set Client Position: (4.1, 1.5, 19.8)
+2025-04-07 17:32:06,568 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,569 - __main__ - INFO - Set Client Position: (4.1, 1.5, 19.8)
+2025-04-07 17:32:06,580 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,581 - __main__ - INFO - Set Client Position: (4.1, 1.5, 19.9)
+2025-04-07 17:32:06,602 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,603 - __main__ - INFO - Set Client Position: (4.1, 1.5, 19.9)
+2025-04-07 17:32:06,624 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,625 - __main__ - INFO - Set Client Position: (4.1, 1.5, 19.9)
+2025-04-07 17:32:06,646 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,647 - __main__ - INFO - Set Client Position: (4.1, 1.5, 19.9)
+2025-04-07 17:32:06,668 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,669 - __main__ - INFO - Set Client Position: (4.1, 1.5, 20.0)
+2025-04-07 17:32:06,690 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,690 - __main__ - INFO - Set Client Position: (4.1, 1.5, 20.0)
+2025-04-07 17:32:06,712 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,713 - __main__ - INFO - Set Client Position: (4.1, 1.5, 20.1)
+2025-04-07 17:32:06,735 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,735 - __main__ - INFO - Set Client Position: (4.1, 1.5, 20.2)
+2025-04-07 17:32:06,745 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,746 - __main__ - INFO - Set Client Position: (4.1, 1.5, 20.2)
+2025-04-07 17:32:06,768 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,768 - __main__ - INFO - Set Client Position: (4.1, 1.5, 20.3)
+2025-04-07 17:32:06,790 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,790 - __main__ - INFO - Set Client Position: (4.1, 1.5, 20.4)
+2025-04-07 17:32:06,812 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,812 - __main__ - INFO - Set Client Position: (4.1, 1.5, 20.5)
+2025-04-07 17:32:06,834 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,834 - __main__ - INFO - Set Client Position: (4.1, 1.5, 20.6)
+2025-04-07 17:32:06,855 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,856 - __main__ - INFO - Set Client Position: (4.1, 1.5, 20.7)
+2025-04-07 17:32:06,867 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,868 - __main__ - INFO - Set Client Position: (4.1, 1.5, 20.8)
+2025-04-07 17:32:06,889 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,889 - __main__ - INFO - Set Client Position: (4.1, 1.5, 20.9)
+2025-04-07 17:32:06,910 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,911 - __main__ - INFO - Set Client Position: (4.1, 1.5, 20.9)
+2025-04-07 17:32:06,933 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,934 - __main__ - INFO - Set Client Position: (4.1, 1.5, 21.0)
+2025-04-07 17:32:06,955 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,956 - __main__ - INFO - Set Client Position: (4.1, 1.5, 21.0)
+2025-04-07 17:32:06,967 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,967 - __main__ - INFO - Set Client Position: (4.1, 1.5, 21.1)
+2025-04-07 17:32:06,989 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:06,990 - __main__ - INFO - Set Client Position: (4.1, 1.5, 21.1)
+2025-04-07 17:32:07,011 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:07,012 - __main__ - INFO - Set Client Position: (4.1, 1.5, 21.2)
+2025-04-07 17:32:07,033 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:07,034 - __main__ - INFO - Set Client Position: (4.1, 1.5, 21.2)
+2025-04-07 17:32:07,055 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:07,056 - __main__ - INFO - Set Client Position: (4.1, 1.5, 21.2)
+2025-04-07 17:32:09,993 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:09,994 - __main__ - INFO - Set Client Position: (4.1, 1.5, 21.2)
+2025-04-07 17:32:10,006 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,007 - __main__ - INFO - Set Client Position: (4.1, 1.5, 21.2)
+2025-04-07 17:32:10,029 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,030 - __main__ - INFO - Set Client Position: (4.1, 1.5, 21.2)
+2025-04-07 17:32:10,052 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,053 - __main__ - INFO - Set Client Position: (4.0, 1.5, 21.3)
+2025-04-07 17:32:10,075 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,076 - __main__ - INFO - Set Client Position: (4.0, 1.5, 21.3)
+2025-04-07 17:32:10,098 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,099 - __main__ - INFO - Set Client Position: (4.0, 1.5, 21.4)
+2025-04-07 17:32:10,120 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,121 - __main__ - INFO - Set Client Position: (4.0, 1.5, 21.4)
+2025-04-07 17:32:10,144 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,144 - __main__ - INFO - Set Client Position: (4.0, 1.5, 21.5)
+2025-04-07 17:32:10,166 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,166 - __main__ - INFO - Set Client Position: (4.0, 1.5, 21.6)
+2025-04-07 17:32:10,188 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,188 - __main__ - INFO - Set Client Position: (4.0, 1.5, 21.6)
+2025-04-07 17:32:10,211 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,211 - __main__ - INFO - Set Client Position: (4.1, 1.5, 21.7)
+2025-04-07 17:32:10,233 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,233 - __main__ - INFO - Set Client Position: (4.1, 1.5, 21.8)
+2025-04-07 17:32:10,277 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,278 - __main__ - INFO - Set Client Position: (4.2, 1.5, 21.9)
+2025-04-07 17:32:10,300 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,300 - __main__ - INFO - Set Client Position: (4.2, 1.5, 22.0)
+2025-04-07 17:32:10,342 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,343 - __main__ - INFO - Set Client Position: (4.3, 1.5, 22.2)
+2025-04-07 17:32:10,831 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,832 - __main__ - INFO - Set Client Position: (5.1, 1.5, 23.7)
+2025-04-07 17:32:10,906 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,907 - __main__ - INFO - Set Client Position: (5.3, 1.5, 23.9)
+2025-04-07 17:32:10,919 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,919 - __main__ - INFO - Set Client Position: (5.3, 1.5, 24.0)
+2025-04-07 17:32:10,941 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,942 - __main__ - INFO - Set Client Position: (5.4, 1.5, 24.0)
+2025-04-07 17:32:10,964 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,965 - __main__ - INFO - Set Client Position: (5.4, 1.5, 24.1)
+2025-04-07 17:32:10,976 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,976 - __main__ - INFO - Set Client Position: (5.5, 1.5, 24.1)
+2025-04-07 17:32:10,988 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:10,989 - __main__ - INFO - Set Client Position: (5.5, 1.5, 24.1)
+2025-04-07 17:32:11,011 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,012 - __main__ - INFO - Set Client Position: (5.6, 1.5, 24.1)
+2025-04-07 17:32:11,022 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,023 - __main__ - INFO - Set Client Position: (5.6, 1.5, 24.1)
+2025-04-07 17:32:11,045 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,046 - __main__ - INFO - Set Client Position: (5.6, 1.5, 24.1)
+2025-04-07 17:32:11,057 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,057 - __main__ - INFO - Set Client Position: (5.7, 1.5, 24.1)
+2025-04-07 17:32:11,069 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,069 - __main__ - INFO - Set Client Position: (5.7, 1.5, 24.1)
+2025-04-07 17:32:11,091 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,091 - __main__ - INFO - Set Client Position: (5.8, 1.5, 24.1)
+2025-04-07 17:32:11,102 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,103 - __main__ - INFO - Set Client Position: (5.8, 1.5, 24.1)
+2025-04-07 17:32:11,125 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,125 - __main__ - INFO - Set Client Position: (5.9, 1.5, 24.1)
+2025-04-07 17:32:11,136 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,136 - __main__ - INFO - Set Client Position: (5.9, 1.5, 24.1)
+2025-04-07 17:32:11,158 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,159 - __main__ - INFO - Set Client Position: (6.0, 1.5, 24.0)
+2025-04-07 17:32:11,170 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,170 - __main__ - INFO - Set Client Position: (6.0, 1.5, 24.0)
+2025-04-07 17:32:11,193 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,193 - __main__ - INFO - Set Client Position: (6.1, 1.5, 24.0)
+2025-04-07 17:32:11,204 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,205 - __main__ - INFO - Set Client Position: (6.2, 1.5, 24.0)
+2025-04-07 17:32:11,227 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,228 - __main__ - INFO - Set Client Position: (6.3, 1.5, 24.0)
+2025-04-07 17:32:11,239 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,239 - __main__ - INFO - Set Client Position: (6.4, 1.5, 23.9)
+2025-04-07 17:32:11,261 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,262 - __main__ - INFO - Set Client Position: (6.4, 1.5, 23.9)
+2025-04-07 17:32:11,272 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,273 - __main__ - INFO - Set Client Position: (6.5, 1.5, 23.9)
+2025-04-07 17:32:11,295 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,295 - __main__ - INFO - Set Client Position: (6.6, 1.5, 23.9)
+2025-04-07 17:32:11,306 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,306 - __main__ - INFO - Set Client Position: (6.7, 1.5, 23.8)
+2025-04-07 17:32:11,327 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,328 - __main__ - INFO - Set Client Position: (6.8, 1.5, 23.8)
+2025-04-07 17:32:11,339 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,340 - __main__ - INFO - Set Client Position: (6.8, 1.5, 23.8)
+2025-04-07 17:32:11,362 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,362 - __main__ - INFO - Set Client Position: (6.9, 1.5, 23.8)
+2025-04-07 17:32:11,374 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,374 - __main__ - INFO - Set Client Position: (7.0, 1.5, 23.7)
+2025-04-07 17:32:11,396 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,397 - __main__ - INFO - Set Client Position: (7.1, 1.5, 23.7)
+2025-04-07 17:32:11,407 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,407 - __main__ - INFO - Set Client Position: (7.1, 1.5, 23.6)
+2025-04-07 17:32:11,429 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,429 - __main__ - INFO - Set Client Position: (7.2, 1.5, 23.6)
+2025-04-07 17:32:11,440 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,441 - __main__ - INFO - Set Client Position: (7.3, 1.5, 23.6)
+2025-04-07 17:32:11,463 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,463 - __main__ - INFO - Set Client Position: (7.3, 1.5, 23.5)
+2025-04-07 17:32:11,475 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,475 - __main__ - INFO - Set Client Position: (7.4, 1.5, 23.5)
+2025-04-07 17:32:11,496 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,497 - __main__ - INFO - Set Client Position: (7.5, 1.5, 23.4)
+2025-04-07 17:32:11,508 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,509 - __main__ - INFO - Set Client Position: (7.5, 1.5, 23.3)
+2025-04-07 17:32:11,521 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,522 - __main__ - INFO - Set Client Position: (7.6, 1.5, 23.3)
+2025-04-07 17:32:11,544 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,544 - __main__ - INFO - Set Client Position: (7.6, 1.5, 23.3)
+2025-04-07 17:32:11,556 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,556 - __main__ - INFO - Set Client Position: (7.7, 1.5, 23.2)
+2025-04-07 17:32:11,577 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,578 - __main__ - INFO - Set Client Position: (7.7, 1.5, 23.2)
+2025-04-07 17:32:11,589 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,590 - __main__ - INFO - Set Client Position: (7.7, 1.5, 23.1)
+2025-04-07 17:32:11,611 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,612 - __main__ - INFO - Set Client Position: (7.8, 1.5, 23.1)
+2025-04-07 17:32:11,623 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,624 - __main__ - INFO - Set Client Position: (7.8, 1.5, 23.0)
+2025-04-07 17:32:11,646 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,646 - __main__ - INFO - Set Client Position: (7.8, 1.5, 23.0)
+2025-04-07 17:32:11,657 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,657 - __main__ - INFO - Set Client Position: (7.8, 1.5, 23.0)
+2025-04-07 17:32:11,679 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,679 - __main__ - INFO - Set Client Position: (7.8, 1.5, 22.9)
+2025-04-07 17:32:11,690 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,690 - __main__ - INFO - Set Client Position: (7.8, 1.5, 22.9)
+2025-04-07 17:32:11,711 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,713 - __main__ - INFO - Set Client Position: (7.8, 1.5, 22.8)
+2025-04-07 17:32:11,736 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,737 - __main__ - INFO - Set Client Position: (7.8, 1.5, 22.8)
+2025-04-07 17:32:11,748 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,749 - __main__ - INFO - Set Client Position: (7.8, 1.5, 22.8)
+2025-04-07 17:32:11,770 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,770 - __main__ - INFO - Set Client Position: (7.8, 1.5, 22.7)
+2025-04-07 17:32:11,792 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,792 - __main__ - INFO - Set Client Position: (7.7, 1.5, 22.7)
+2025-04-07 17:32:11,814 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,814 - __main__ - INFO - Set Client Position: (7.7, 1.5, 22.7)
+2025-04-07 17:32:11,836 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,836 - __main__ - INFO - Set Client Position: (7.6, 1.5, 22.7)
+2025-04-07 17:32:11,858 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,859 - __main__ - INFO - Set Client Position: (7.6, 1.5, 22.7)
+2025-04-07 17:32:11,881 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,881 - __main__ - INFO - Set Client Position: (7.5, 1.5, 22.7)
+2025-04-07 17:32:11,903 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,903 - __main__ - INFO - Set Client Position: (7.5, 1.5, 22.7)
+2025-04-07 17:32:11,926 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,926 - __main__ - INFO - Set Client Position: (7.4, 1.5, 22.7)
+2025-04-07 17:32:11,948 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,948 - __main__ - INFO - Set Client Position: (7.3, 1.5, 22.7)
+2025-04-07 17:32:11,971 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,971 - __main__ - INFO - Set Client Position: (7.3, 1.5, 22.7)
+2025-04-07 17:32:11,994 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:11,994 - __main__ - INFO - Set Client Position: (7.2, 1.5, 22.8)
+2025-04-07 17:32:12,017 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,017 - __main__ - INFO - Set Client Position: (7.1, 1.5, 22.8)
+2025-04-07 17:32:12,039 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,039 - __main__ - INFO - Set Client Position: (7.0, 1.5, 22.9)
+2025-04-07 17:32:12,061 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,062 - __main__ - INFO - Set Client Position: (6.9, 1.5, 22.9)
+2025-04-07 17:32:12,083 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,083 - __main__ - INFO - Set Client Position: (6.8, 1.5, 22.9)
+2025-04-07 17:32:12,106 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,106 - __main__ - INFO - Set Client Position: (6.6, 1.5, 23.0)
+2025-04-07 17:32:12,129 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,129 - __main__ - INFO - Set Client Position: (6.5, 1.5, 23.0)
+2025-04-07 17:32:12,162 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,162 - __main__ - INFO - Set Client Position: (6.4, 1.5, 22.9)
+2025-04-07 17:32:12,194 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,195 - __main__ - INFO - Set Client Position: (6.2, 1.5, 22.9)
+2025-04-07 17:32:12,217 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,217 - __main__ - INFO - Set Client Position: (6.1, 1.5, 22.9)
+2025-04-07 17:32:12,251 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,251 - __main__ - INFO - Set Client Position: (6.0, 1.5, 22.8)
+2025-04-07 17:32:12,274 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,274 - __main__ - INFO - Set Client Position: (5.9, 1.5, 22.8)
+2025-04-07 17:32:12,295 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,296 - __main__ - INFO - Set Client Position: (5.8, 1.5, 22.7)
+2025-04-07 17:32:12,318 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,319 - __main__ - INFO - Set Client Position: (5.8, 1.5, 22.7)
+2025-04-07 17:32:12,341 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,341 - __main__ - INFO - Set Client Position: (5.7, 1.5, 22.6)
+2025-04-07 17:32:12,374 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,374 - __main__ - INFO - Set Client Position: (5.7, 1.5, 22.6)
+2025-04-07 17:32:12,396 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,397 - __main__ - INFO - Set Client Position: (5.7, 1.5, 22.5)
+2025-04-07 17:32:12,418 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,419 - __main__ - INFO - Set Client Position: (5.6, 1.5, 22.4)
+2025-04-07 17:32:12,441 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,442 - __main__ - INFO - Set Client Position: (5.6, 1.5, 22.4)
+2025-04-07 17:32:12,474 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,474 - __main__ - INFO - Set Client Position: (5.6, 1.5, 22.4)
+2025-04-07 17:32:12,496 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,496 - __main__ - INFO - Set Client Position: (5.6, 1.5, 22.3)
+2025-04-07 17:32:12,518 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,519 - __main__ - INFO - Set Client Position: (5.7, 1.5, 22.3)
+2025-04-07 17:32:12,541 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,542 - __main__ - INFO - Set Client Position: (5.7, 1.5, 22.3)
+2025-04-07 17:32:12,563 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,563 - __main__ - INFO - Set Client Position: (5.7, 1.5, 22.3)
+2025-04-07 17:32:12,586 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,586 - __main__ - INFO - Set Client Position: (5.7, 1.5, 22.3)
+2025-04-07 17:32:12,608 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,609 - __main__ - INFO - Set Client Position: (5.7, 1.5, 22.4)
+2025-04-07 17:32:12,642 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,642 - __main__ - INFO - Set Client Position: (5.8, 1.5, 22.4)
+2025-04-07 17:32:12,664 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,664 - __main__ - INFO - Set Client Position: (5.8, 1.5, 22.4)
+2025-04-07 17:32:12,686 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,686 - __main__ - INFO - Set Client Position: (5.8, 1.5, 22.5)
+2025-04-07 17:32:12,719 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,720 - __main__ - INFO - Set Client Position: (5.8, 1.5, 22.6)
+2025-04-07 17:32:12,742 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,742 - __main__ - INFO - Set Client Position: (5.8, 1.5, 22.7)
+2025-04-07 17:32:12,775 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,776 - __main__ - INFO - Set Client Position: (5.8, 1.5, 22.8)
+2025-04-07 17:32:12,797 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,798 - __main__ - INFO - Set Client Position: (5.8, 1.5, 22.8)
+2025-04-07 17:32:12,830 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,831 - __main__ - INFO - Set Client Position: (5.8, 1.5, 22.9)
+2025-04-07 17:32:12,853 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,853 - __main__ - INFO - Set Client Position: (5.8, 1.5, 22.9)
+2025-04-07 17:32:12,885 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,886 - __main__ - INFO - Set Client Position: (5.8, 1.5, 22.9)
+2025-04-07 17:32:12,941 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,941 - __main__ - INFO - Set Client Position: (5.8, 1.5, 22.9)
+2025-04-07 17:32:12,974 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,974 - __main__ - INFO - Set Client Position: (5.8, 1.5, 22.9)
+2025-04-07 17:32:12,995 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:12,996 - __main__ - INFO - Set Client Position: (5.8, 1.5, 22.8)
+2025-04-07 17:32:13,028 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:13,029 - __main__ - INFO - Set Client Position: (5.7, 1.5, 22.8)
+2025-04-07 17:32:13,052 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:13,052 - __main__ - INFO - Set Client Position: (5.7, 1.5, 22.7)
+2025-04-07 17:32:13,085 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:13,086 - __main__ - INFO - Set Client Position: (5.7, 1.5, 22.6)
+2025-04-07 17:32:13,108 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:13,108 - __main__ - INFO - Set Client Position: (5.7, 1.5, 22.6)
+2025-04-07 17:32:13,141 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:13,142 - __main__ - INFO - Set Client Position: (5.7, 1.5, 22.6)
+2025-04-07 17:32:13,174 - __main__ - DEBUG - Decoded opcode: 0003
+2025-04-07 17:32:13,174 - __main__ - INFO - Set Client Position: (5.7, 1.5, 22.6)

@@ -37,3 +37,4 @@ C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\Unity.VisualEffectG
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\Unity.RenderPipelines.HighDefinition.Config.Runtime.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\Boxophobic.Utils.Scripts.dll
 C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\Il2CppSystem.Memory.dll
+C:\Users\Nick\Documents\GitHub\CMSOnline\CMSOnline\bin\Debug\0Harmony.dll

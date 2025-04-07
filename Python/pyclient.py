@@ -50,7 +50,7 @@ if verbose:
 
 isRunning = False
 
-sock = U.UDPComms(udpIP="127.0.0.1", portTX=8000, portRX=8001, enableRX=True, suppressWarnings=False)
+sock = U.UDPComms(udpIP="127.0.0.1", portTX=8002, portRX=8003, enableRX=True, suppressWarnings=False)
 
 def ReceiveDataContinuous():
     while True:
@@ -183,7 +183,7 @@ def handle_server():
                 print(f"Received from remote (text): {Fore.MAGENTA}{decodedData}{Style.RESET_ALL}")
                 sock.SendData(decodedData)  
             elif data.startswith(b"BINARY"):
-                binary_data = data[13:]
+                binary_data = data[12:]
                 print(f"Received binary data: {Fore.LIGHTCYAN_EX}{binary_data[:20]}...{Style.RESET_ALL}")  
                 write_shared_save(binary_data)     
             else:

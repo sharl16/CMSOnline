@@ -5,10 +5,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{C4D5DFA2-2E97-4A56-AB79-ECB6997D9862}|CMSOnline\\CMSOnline.csproj|c:\\users\\nick\\documents\\github\\cmsonline\\cmsonline\\entry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C4D5DFA2-2E97-4A56-AB79-ECB6997D9862}|CMSOnline\\CMSOnline.csproj|solutionrelative:cmsonline\\entry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C4D5DFA2-2E97-4A56-AB79-ECB6997D9862}|CMSOnline\\CMSOnline.csproj|C:\\Users\\Nick\\Documents\\GitHub\\CMSOnline\\cmsonline\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4D5DFA2-2E97-4A56-AB79-ECB6997D9862}|CMSOnline\\CMSOnline.csproj|solutionrelative:cmsonline\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -28,26 +24,9 @@
               "RelativeDocumentMoniker": "CMSOnline\\Entry.cs",
               "ToolTip": "C:\\Users\\Nick\\Documents\\GitHub\\CMSOnline\\CMSOnline\\Entry.cs",
               "RelativeToolTip": "CMSOnline\\Entry.cs",
-              "ViewState": "AgIAADcAAAAAAAAAAAAqwFIAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAFEBAAAAAAAAAAAQwO8AAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-03-16T13:44:58.064Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "AssemblyInfo.cs",
-              "DocumentMoniker": "C:\\Users\\Nick\\Documents\\GitHub\\CMSOnline\\CMSOnline\\Properties\\AssemblyInfo.cs",
-              "RelativeDocumentMoniker": "CMSOnline\\Properties\\AssemblyInfo.cs",
-              "ToolTip": "C:\\Users\\Nick\\Documents\\GitHub\\CMSOnline\\CMSOnline\\Properties\\AssemblyInfo.cs",
-              "RelativeToolTip": "CMSOnline\\Properties\\AssemblyInfo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABCAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-16T13:45:40.86Z",
               "EditorCaption": ""
             }
           ]
